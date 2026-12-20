@@ -68,7 +68,7 @@ const hasDynamicComponent = computed(() => Boolean(dynamicComponent.value))
         <div
           v-else
           :class="hasDynamicComponent
-            ? 'w-full rounded-[1.75rem] border border-white/60 bg-white/50 p-3 shadow-[0_18px_55px_rgba(15,23,42,0.08),inset_0_1px_0_rgba(255,255,255,0.5)] backdrop-blur-xl dark:border-white/[0.085] dark:bg-white/[0.20] dark:shadow-[0_18px_55px_rgba(0,0,0,0.20),inset_0_1px_0_rgba(255,255,255,0.075)]'
+            ? 'w-full rounded-[1.75rem] border border-white/60 bg-white/50 p-3 shadow-[0_18px_55px_rgba(15,23,42,0.08),inset_0_1px_0_rgba(255,255,255,0.5)] dark:border-white/[0.085] dark:bg-white/[0.20] dark:shadow-[0_18px_55px_rgba(0,0,0,0.20),inset_0_1px_0_rgba(255,255,255,0.075)]'
             : 'w-fit max-w-[88%] rounded-[1.65rem] rounded-bl-[0.7rem] border border-white/70 bg-[#E9E9EB]/95 px-4 py-2.5 text-[15px] font-medium leading-snug text-neutral-950 shadow-[0_10px_30px_rgba(15,23,42,0.08),inset_0_1px_0_rgba(255,255,255,0.7)] backdrop-blur-md dark:border-white/[0.085] dark:bg-white/[0.13] dark:text-white dark:shadow-[0_10px_30px_rgba(0,0,0,0.16),inset_0_1px_0_rgba(255,255,255,0.07)] sm:max-w-[68%] md:max-w-[58%]'"
         >
           <component

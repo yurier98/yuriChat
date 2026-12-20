@@ -107,10 +107,6 @@
           "icon": "i-logos-django-icon"
         },
         {
-          "name": "AdonisJS",
-          "icon": "i-logos-adonisjs-icon"
-        },
-        {
           "name": "Nuxt (Nitro)",
           "icon": "i-logos-nuxt-icon"
         },
@@ -121,10 +117,6 @@
         {
           "name": "Redis",
           "icon": "i-logos-redis"
-        },
-        {
-          "name": "MariaDB",
-          "icon": "i-logos-mariadb-icon"
         },
         {
           "name": "NestJS",
@@ -167,14 +159,6 @@
         {
           "name": "GitLab",
           "icon": "i-logos-gitlab"
-        },
-        {
-          "name": "Traefik",
-          "icon": "i-devicon-traefikproxy"
-        },
-        {
-          "name": "Proxmox",
-          "icon": "i-devicon-proxmox-wordmark"
         },
         {
           "name": "Linux",
@@ -371,6 +355,10 @@
         "pt": "Inteligência Artificial e Automação"
       },
       "items": [
+        {
+          "name": "Claude",
+          "icon": "i-simple-icons-claude"
+        },
         {
           "name": {
             "en": "LLMs & prompt engineering",
