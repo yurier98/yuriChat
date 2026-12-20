@@ -1,34 +1,49 @@
 {
   "title": {
     "en": "Project Manager",
-    "es": "Project Manager"
+    "es": "Jefe de Proyecto",
+    "pt": "Gerente de Projetos"
   },
   "company": "Parque Científico Tecnológico de la Habana",
   "companyUrl": "https://www.3ce.cu",
   "startDate": "2024-04",
   "endDate": "2025-10",
-  "location": "La Habana, Cuba",
+  "location": {
+    "en": "Havana, Cuba",
+    "es": "La Habana, Cuba",
+    "pt": "Havana, Cuba"
+  },
   "highlights": [
     {
-      "en": "I lead a multidisciplinary agile team of 5 people through the complete life cycle of the GoYRENT project, an innovative platform for rental management.",
-      "es": "Lidero un equipo ágil multidisciplinario de 5 personas en el ciclo de vida completo del proyecto GoYRENT, una plataforma innovadora para la gestión de alquileres."
+      "en": "Led a multidisciplinary agile team of 5 through the full life cycle of GoYRENT, a rental management platform.",
+      "es": "Lideré un equipo ágil multidisciplinario de 5 personas en el ciclo de vida completo de GoYRENT, una plataforma para la gestión de alquileres.",
+      "pt": "Liderei uma equipe ágil multidisciplinar de 5 pessoas no ciclo de vida completo do GoYRENT, uma plataforma para gestão de aluguéis."
     },
     {
-      "en": "I plan and execute the project by applying agile and hybrid methodologies, optimizing workflows to guarantee the delivery of high-quality products.",
-      "es": "Planifico y ejecuto el proyecto aplicando metodologías ágiles e híbridas, optimizando los flujos de trabajo para garantizar la entrega de productos de alta calidad."
+      "en": "Planned and ran the project with agile and hybrid methodologies, streamlining workflows to ship a high-quality product.",
+      "es": "Planifiqué y ejecuté el proyecto aplicando metodologías ágiles e híbridas, optimizando los flujos de trabajo para entregar un producto de alta calidad.",
+      "pt": "Planejei e executei o projeto com metodologias ágeis e híbridas, otimizando os fluxos de trabalho para entregar um produto de alta qualidade."
     },
     {
-      "en": "I manage and prioritize the product backlog, collaborating closely on user experience (UX) design to ensure an intuitive platform aligned with the end user's needs.",
-      "es": "Gestiono y priorizo el backlog del producto, colaborando estrechamente en el diseño de la experiencia de usuario (UX) para asegurar una plataforma intuitiva y alineada con las necesidades del usuario final."
+      "en": "Managed and prioritised the product backlog, working closely on UX design to keep the platform aligned with end users' needs.",
+      "es": "Gestioné y prioricé el backlog del producto, colaborando estrechamente en el diseño de UX para alinear la plataforma con las necesidades del usuario final.",
+      "pt": "Gerenciei e priorizei o backlog do produto, colaborando de perto no design de UX para alinhar a plataforma às necessidades do usuário final."
     },
     {
-      "en": "I lead project monitoring and control using tools such as OpenProject and GitHub, facilitating collaboration, transparency and effective communication.",
-      "es": "Dirijo el seguimiento y control del proyecto utilizando herramientas como OpenProject y GitHub, facilitando la colaboración, la transparencia y una comunicación efectiva."
+      "en": "Led project monitoring and control with OpenProject and GitHub, fostering collaboration, transparency and clear communication.",
+      "es": "Dirigí el seguimiento y control del proyecto con OpenProject y GitHub, facilitando la colaboración, la transparencia y la comunicación efectiva.",
+      "pt": "Conduzi o monitoramento e controle do projeto com OpenProject e GitHub, favorecendo colaboração, transparência e comunicação efetiva."
     },
     {
-      "en": "I foster a continuous-improvement work environment, applying emotional intelligence and problem-solving skills to keep the team proactive and high-performing.",
-      "es": "Fomento un entorno de trabajo de mejora continua, aplicando inteligencia emocional y habilidades de resolución de problemas para mantener un equipo proactivo y de alto rendimiento."
+      "en": "Built a culture of continuous improvement, using emotional intelligence and problem solving to keep the team proactive and high-performing.",
+      "es": "Fomenté un entorno de mejora continua, aplicando inteligencia emocional y resolución de problemas para mantener un equipo proactivo y de alto rendimiento.",
+      "pt": "Fomentei um ambiente de melhoria contínua, aplicando inteligência emocional e resolução de problemas para manter a equipe proativa e de alto desempenho."
     }
   ],
-  "tags": ["Scrum", "OpenProject", "GitHub", "UX"]
+  "tags": [
+    "Scrum",
+    "OpenProject",
+    "GitHub",
+    "UX"
+  ]
 }

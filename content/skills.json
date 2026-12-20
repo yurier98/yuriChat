@@ -2,112 +2,416 @@
   "body": [
     {
       "id": "languages",
-      "name": { "en": "Programming Languages", "es": "Lenguajes de programación" },
+      "name": {
+        "en": "Programming Languages",
+        "es": "Lenguajes de programación",
+        "pt": "Linguagens de programação"
+      },
       "items": [
-        { "name": "TypeScript", "icon": "i-logos-typescript-icon" },
-        { "name": "JavaScript", "icon": "i-logos-javascript" },
-        { "name": "Python", "icon": "i-logos-python" }
+        {
+          "name": "TypeScript",
+          "icon": "i-logos-typescript-icon"
+        },
+        {
+          "name": "JavaScript",
+          "icon": "i-logos-javascript"
+        },
+        {
+          "name": "Python",
+          "icon": "i-logos-python"
+        }
       ]
     },
     {
       "id": "web",
-      "name": { "en": "Web & Frontend", "es": "Web y Frontend" },
+      "name": {
+        "en": "Web & Frontend",
+        "es": "Web y Frontend",
+        "pt": "Web e Frontend"
+      },
       "items": [
-        { "name": "HTML5", "icon": "i-logos-html-5" },
-        { "name": "CSS3", "icon": "i-logos-css-3" },
-        { "name": "Nuxt", "icon": "i-logos-nuxt-icon" },
-        { "name": "Vue", "icon": "i-logos-vue" },
-        { "name": "Vite", "icon": "i-logos-vitejs" },
-        { "name": "TailwindCSS", "icon": "i-logos-tailwindcss-icon" }
+        {
+          "name": "HTML5",
+          "icon": "i-logos-html-5"
+        },
+        {
+          "name": "CSS3",
+          "icon": "i-logos-css-3"
+        },
+        {
+          "name": "Nuxt",
+          "icon": "i-logos-nuxt-icon"
+        },
+        {
+          "name": "Vue",
+          "icon": "i-logos-vue"
+        },
+        {
+          "name": "Vite",
+          "icon": "i-logos-vitejs"
+        },
+        {
+          "name": "TailwindCSS",
+          "icon": "i-logos-tailwindcss-icon"
+        }
       ]
     },
     {
       "id": "mobile",
-      "name": { "en": "Mobile", "es": "Móvil" },
+      "name": {
+        "en": "Mobile",
+        "es": "Móvil",
+        "pt": "Mobile"
+      },
       "items": [
-        { "name": "React Native", "icon": "i-devicon-reactnative" },
-        { "name": "Swift (iOS)", "icon": "i-logos-swift" }
+        {
+          "name": "React Native",
+          "icon": "i-devicon-reactnative"
+        },
+        {
+          "name": "Swift (iOS)",
+          "icon": "i-logos-swift"
+        }
       ]
     },
     {
       "id": "backend",
-      "name": { "en": "Backend", "es": "Backend" },
+      "name": {
+        "en": "Backend",
+        "es": "Backend",
+        "pt": "Backend"
+      },
       "items": [
-        { "name": "Django", "icon": "i-logos-django-icon" },
-        { "name": "AdonisJS", "icon": "i-logos-adonisjs-icon" },
-        { "name": "Nuxt (Nitro)", "icon": "i-logos-nuxt-icon" },
-        { "name": "PostgreSQL", "icon": "i-logos-postgresql" },
-        { "name": "Redis", "icon": "i-logos-redis" },
-        { "name": "MariaDB", "icon": "i-logos-mariadb-icon" }
+        {
+          "name": "Django",
+          "icon": "i-logos-django-icon"
+        },
+        {
+          "name": "AdonisJS",
+          "icon": "i-logos-adonisjs-icon"
+        },
+        {
+          "name": "Nuxt (Nitro)",
+          "icon": "i-logos-nuxt-icon"
+        },
+        {
+          "name": "PostgreSQL",
+          "icon": "i-logos-postgresql"
+        },
+        {
+          "name": "Redis",
+          "icon": "i-logos-redis"
+        },
+        {
+          "name": "MariaDB",
+          "icon": "i-logos-mariadb-icon"
+        }
       ]
     },
     {
       "id": "devops",
-      "name": { "en": "DevOps & Infrastructure", "es": "DevOps e Infraestructura" },
+      "name": {
+        "en": "DevOps & Infrastructure",
+        "es": "DevOps e Infraestructura",
+        "pt": "DevOps e Infraestrutura"
+      },
       "items": [
-        { "name": "Docker", "icon": "i-logos-docker-icon" },
-        { "name": "Git", "icon": "i-logos-git-icon" },
-        { "name": "GitHub", "icon": "i-logos-github-icon" },
-        { "name": "GitLab", "icon": "i-logos-gitlab" },
-        { "name": "Traefik", "icon": "i-devicon-traefikproxy" },
-        { "name": "Proxmox", "icon": "i-devicon-proxmox-wordmark" },
-        { "name": "Linux", "icon": "i-logos-linux-tux" },
-        { "name": "CloudFlare", "icon": "i-logos-cloudflare-icon" }
+        {
+          "name": "Docker",
+          "icon": "i-logos-docker-icon"
+        },
+        {
+          "name": "Git",
+          "icon": "i-logos-git-icon"
+        },
+        {
+          "name": "GitHub",
+          "icon": "i-logos-github-icon"
+        },
+        {
+          "name": "GitLab",
+          "icon": "i-logos-gitlab"
+        },
+        {
+          "name": "Traefik",
+          "icon": "i-devicon-traefikproxy"
+        },
+        {
+          "name": "Proxmox",
+          "icon": "i-devicon-proxmox-wordmark"
+        },
+        {
+          "name": "Linux",
+          "icon": "i-logos-linux-tux"
+        },
+        {
+          "name": "CloudFlare",
+          "icon": "i-logos-cloudflare-icon"
+        }
       ]
     },
     {
       "id": "methodologies",
-      "name": { "en": "Methodologies", "es": "Metodologías" },
+      "name": {
+        "en": "Methodologies",
+        "es": "Metodologías",
+        "pt": "Metodologias"
+      },
       "items": [
-        { "name": { "en": "Scrum", "es": "Scrum" } },
-        { "name": { "en": "Agile", "es": "Ágil" } },
-        { "name": { "en": "Kanban", "es": "Kanban" } },
-        { "name": { "en": "PMBOK", "es": "PMBOK" } },
-        { "name": { "en": "Hybrid methodologies", "es": "Metodologías híbridas" } }
+        {
+          "name": {
+            "en": "Scrum",
+            "es": "Scrum",
+            "pt": "Scrum"
+          }
+        },
+        {
+          "name": {
+            "en": "Agile",
+            "es": "Ágil",
+            "pt": "Ágil"
+          }
+        },
+        {
+          "name": {
+            "en": "Kanban",
+            "es": "Kanban",
+            "pt": "Kanban"
+          }
+        },
+        {
+          "name": {
+            "en": "PMBOK",
+            "es": "PMBOK",
+            "pt": "PMBOK"
+          }
+        },
+        {
+          "name": {
+            "en": "Hybrid methodologies",
+            "es": "Metodologías híbridas",
+            "pt": "Metodologias híbridas"
+          }
+        }
       ]
     },
     {
       "id": "project-management",
-      "name": { "en": "Project Management", "es": "Gestión de Proyectos" },
+      "name": {
+        "en": "Project Management",
+        "es": "Gestión de Proyectos",
+        "pt": "Gestão de Projetos"
+      },
       "items": [
-        { "name": { "en": "Agile project management", "es": "Gestión ágil de proyectos" } },
-        { "name": { "en": "Backlog management", "es": "Gestión de backlog" } },
-        { "name": { "en": "Team leadership", "es": "Liderazgo de equipos" } },
-        { "name": { "en": "Stakeholder communication", "es": "Comunicación con stakeholders" } },
-        { "name": { "en": "User-centered design (UX)", "es": "Diseño centrado en el usuario (UX)" } }
+        {
+          "name": {
+            "en": "Agile project management",
+            "es": "Gestión ágil de proyectos",
+            "pt": "Gestão ágil de projetos"
+          }
+        },
+        {
+          "name": {
+            "en": "Backlog management",
+            "es": "Gestión de backlog",
+            "pt": "Gestão de backlog"
+          }
+        },
+        {
+          "name": {
+            "en": "Team leadership",
+            "es": "Liderazgo de equipos",
+            "pt": "Liderança de equipes"
+          }
+        },
+        {
+          "name": {
+            "en": "Stakeholder communication",
+            "es": "Comunicación con stakeholders",
+            "pt": "Comunicação com stakeholders"
+          }
+        },
+        {
+          "name": {
+            "en": "User-centered design (UX)",
+            "es": "Diseño centrado en el usuario (UX)",
+            "pt": "Design centrado no usuário (UX)"
+          }
+        }
       ]
     },
     {
       "id": "soft-skills",
-      "name": { "en": "Soft Skills", "es": "Habilidades blandas" },
+      "name": {
+        "en": "Soft Skills",
+        "es": "Habilidades blandas",
+        "pt": "Habilidades comportamentais"
+      },
       "items": [
-        { "name": { "en": "Communication", "es": "Comunicación" } },
-        { "name": { "en": "Teamwork", "es": "Trabajo en equipo" } },
-        { "name": { "en": "Problem solving", "es": "Resolución de problemas" } },
-        { "name": { "en": "Emotional intelligence", "es": "Inteligencia emocional" } },
-        { "name": { "en": "Continuous improvement", "es": "Mejora continua" } },
-        { "name": { "en": "Adaptability", "es": "Adaptabilidad" } }
+        {
+          "name": {
+            "en": "Self-management",
+            "es": "Autogestión y autoorganización",
+            "pt": "Autogestão e auto-organização"
+          }
+        },
+        {
+          "name": {
+            "en": "Critical & analytical thinking",
+            "es": "Pensamiento crítico y analítico",
+            "pt": "Pensamento crítico e analítico"
+          }
+        },
+        {
+          "name": {
+            "en": "Communication",
+            "es": "Comunicación",
+            "pt": "Comunicação"
+          }
+        },
+        {
+          "name": {
+            "en": "Teamwork",
+            "es": "Trabajo en equipo",
+            "pt": "Trabalho em equipe"
+          }
+        },
+        {
+          "name": {
+            "en": "Problem solving",
+            "es": "Resolución de problemas",
+            "pt": "Resolução de problemas"
+          }
+        },
+        {
+          "name": {
+            "en": "Emotional intelligence",
+            "es": "Inteligencia emocional",
+            "pt": "Inteligência emocional"
+          }
+        },
+        {
+          "name": {
+            "en": "Continuous improvement",
+            "es": "Mejora continua",
+            "pt": "Melhoria contínua"
+          }
+        },
+        {
+          "name": {
+            "en": "Adaptability",
+            "es": "Adaptabilidad",
+            "pt": "Adaptabilidade"
+          }
+        }
       ]
     },
     {
       "id": "ai-automation",
-      "name": { "en": "AI & Automation", "es": "Inteligencia Artificial y Automatización" },
+      "name": {
+        "en": "AI & Automation",
+        "es": "Inteligencia Artificial y Automatización",
+        "pt": "Inteligência Artificial e Automação"
+      },
       "items": [
-        { "name": { "en": "LLMs & prompt engineering", "es": "LLMs e ingeniería de prompts" }, "icon": "i-ph-brain-duotone" },
-        { "name": { "en": "RAG architectures", "es": "Arquitecturas RAG" }, "icon": "i-ph-cube-duotone" },
-        { "name": { "en": "Multi-agent systems", "es": "Sistemas multiagente" }, "icon": "i-ph-robot-duotone" },
-        { "name": { "en": "Computer vision", "es": "Visión por computadora" }, "icon": "i-ph-sparkle-duotone" },
-        { "name": { "en": "Process automation", "es": "Automatización de procesos" }, "icon": "i-ph-gear-six-duotone" }
+        {
+          "name": {
+            "en": "LLMs & prompt engineering",
+            "es": "LLMs e ingeniería de prompts",
+            "pt": "LLMs e engenharia de prompts"
+          },
+          "icon": "i-ph-brain-duotone"
+        },
+        {
+          "name": {
+            "en": "RAG architectures",
+            "es": "Arquitecturas RAG",
+            "pt": "Arquiteturas RAG"
+          },
+          "icon": "i-ph-cube-duotone"
+        },
+        {
+          "name": {
+            "en": "Multi-agent systems",
+            "es": "Sistemas multiagente",
+            "pt": "Sistemas multiagente"
+          },
+          "icon": "i-ph-robot-duotone"
+        },
+        {
+          "name": {
+            "en": "Computer vision",
+            "es": "Visión por computadora",
+            "pt": "Visão computacional"
+          },
+          "icon": "i-ph-sparkle-duotone"
+        },
+        {
+          "name": {
+            "en": "Process automation",
+            "es": "Automatización de procesos",
+            "pt": "Automação de processos"
+          },
+          "icon": "i-ph-gear-six-duotone"
+        },
+        {
+          "name": {
+            "en": "Augmented reality",
+            "es": "Realidad aumentada",
+            "pt": "Realidade aumentada"
+          },
+          "icon": "i-ph-cube-focus-duotone"
+        }
       ]
     },
     {
       "id": "product-entrepreneurship",
-      "name": { "en": "Product & Entrepreneurship", "es": "Producto y Emprendimiento" },
+      "name": {
+        "en": "Product & Entrepreneurship",
+        "es": "Producto y Emprendimiento",
+        "pt": "Produto e Empreendedorismo"
+      },
       "items": [
-        { "name": { "en": "Product design", "es": "Diseño de producto" }, "icon": "i-ph-lightbulb-duotone" },
-        { "name": { "en": "MVP & discovery", "es": "MVP y descubrimiento" }, "icon": "i-ph-rocket-launch-duotone" },
-        { "name": { "en": "Collaboration", "es": "Colaboración" }, "icon": "i-ph-handshake-duotone" },
-        { "name": { "en": "Roadmapping", "es": "Roadmap" }, "icon": "i-ph-chart-line-up-duotone" }
+        {
+          "name": {
+            "en": "Software architecture",
+            "es": "Arquitectura de software",
+            "pt": "Arquitetura de software"
+          },
+          "icon": "i-ph-blueprint-duotone"
+        },
+        {
+          "name": {
+            "en": "Product design",
+            "es": "Diseño de producto",
+            "pt": "Design de produto"
+          },
+          "icon": "i-ph-lightbulb-duotone"
+        },
+        {
+          "name": {
+            "en": "MVP & discovery",
+            "es": "MVP y descubrimiento",
+            "pt": "MVP e discovery"
+          },
+          "icon": "i-ph-rocket-launch-duotone"
+        },
+        {
+          "name": {
+            "en": "Collaboration",
+            "es": "Colaboración",
+            "pt": "Colaboração"
+          },
+          "icon": "i-ph-handshake-duotone"
+        },
+        {
+          "name": {
+            "en": "Roadmapping",
+            "es": "Roadmap",
+            "pt": "Roadmap"
+          },
+          "icon": "i-ph-chart-line-up-duotone"
+        }
       ]
     }
   ]

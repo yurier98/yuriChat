@@ -1,9 +1,17 @@
 {
   "kind": "degree",
-  "title": { "en": "Computer Science Engineering", "es": "Ingeniería en Ciencias Informáticas" },
+  "title": {
+    "en": "Computer Science Engineering",
+    "es": "Ingeniería en Ciencias Informáticas",
+    "pt": "Engenharia em Ciências Informáticas"
+  },
   "institution": "Universidad de las Ciencias Informáticas",
   "institutionUrl": "https://www.uci.cu",
-  "location": "La Habana, Cuba",
+  "location": {
+    "en": "Havana, Cuba",
+    "es": "La Habana, Cuba",
+    "pt": "Havana, Cuba"
+  },
   "startDate": "2017",
   "endDate": "2022"
 }

@@ -15,7 +15,7 @@ const searchTerm = ref('')
 const openMessageModal = ref(false)
 const openClearModal = ref(false)
 
-const { t, locale } = useI18n({ useScope: 'global' })
+const { t } = useI18n({ useScope: 'global' })
 const { messages, submitMessage } = useChat()
 const { clearMessages, messages: storeMessages } = useChatStore()
 
@@ -32,7 +32,15 @@ function onSelect(item: CommandPaletteItem) {
   submitMessage(item.type, item.prompt, item.fetchStates ?? [])
 }
 
-const { changeLocale } = useLanguage()
+const { nextLocale } = useLanguage()
+const localePath = useLocalePath()
+// Group headings are i18n keys for the generic groups and a proper name for the first one.
+const groups = computed(() => messages.map(group => ({
+  ...group,
+  label: group.label.startsWith('command.')
+    ? t(group.label)
+    : group.label,
+})))
 const { dark, toggleDark } = useTheme()
 
 defineShortcuts({
@@ -40,11 +48,7 @@ defineShortcuts({
   enter: () => openMessageModal.value = !openMessageModal.value,
   meta_k: () => openMessageModal.value = !openMessageModal.value,
   meta_d: () => openClearModal.value = !openClearModal.value,
-  l: () => changeLocale(locale.value === 'en'
-    ? 'es'
-    : locale.value === 'es'
-      ? 'es'
-      : 'en'),
+  l: () => nextLocale(),
   t: () => toggleDark({ clientX: window.innerWidth / 2, clientY: window.innerHeight }),
 })
 
@@ -116,12 +120,12 @@ const toolTipContent = {
 const router = useRouter()
 function goHome() {
   clearMessages()
-  router.push('/')
+  router.push(localePath('/'))
 }
 
 const route = useRoute()
 function isRoute(name: string): boolean {
-  return route.path.includes(name) && route.name !== '/'
+  return route.path.includes(name)
 }
 </script>
 
@@ -166,7 +170,7 @@ function isRoute(name: string): boolean {
             <UCommandPalette
               close
               :ui="commandPaletteUi"
-              :groups="messages"
+              :groups="groups"
               icon="i-ph-paper-plane-tilt-duotone"
               :autofocus="false"
               :placeholder="t('palette.cmd.placeholder')"
@@ -275,7 +279,7 @@ function isRoute(name: string): boolean {
             icon="i-ph-books-duotone"
             class="w-full justify-center p-2"
             :class="dockButtonClass"
-            href="/writings"
+            :to="localePath('/writings')"
           />
         </UTooltip>
         <UTooltip
@@ -293,7 +297,7 @@ function isRoute(name: string): boolean {
             icon="i-ph-code-duotone"
             class="w-full justify-center p-2"
             :class="dockButtonClass"
-            href="/projects"
+            :to="localePath('/projects')"
           />
         </UTooltip>
       </div>
@@ -310,7 +314,7 @@ function isRoute(name: string): boolean {
               :icon="dark ? 'i-ph-moon-duotone' : 'i-ph-sun-duotone'"
               color="neutral"
               variant="outline"
-              aria-label="Toggle dark mode"
+              :aria-label="t('palette.tooltip.theme')"
               :class="dockButtonClass"
               size="xl"
               @click.prevent="toggleDark"
@@ -327,10 +331,10 @@ function isRoute(name: string): boolean {
               icon="i-ph-translate-duotone"
               color="neutral"
               variant="outline"
-              aria-label="Change language"
+              :aria-label="t('palette.tooltip.language')"
               :class="dockButtonClass"
               size="xl"
-              @click.prevent="changeLocale(locale === 'en' ? 'es' : locale === 'es' ? 'en' : 'es')"
+              @click.prevent="nextLocale"
             />
           </UTooltip>
         </div>

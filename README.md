@@ -5,7 +5,7 @@ A modern, interactive personal portfolio built with Nuxt 4, featuring an AI-powe
 ## 🚀 Features
 
 - **🤖 Interactive AI Chat**: Real-time chat interface with AI responses
-- **🌍 Multilingual Support**: English and Spanish language support
+- **🌍 Multilingual Support**: English, Spanish and Brazilian Portuguese
 - **📱 Responsive Design**: Mobile-first approach with Tailwind CSS
 - **🎨 Modern UI**: Built with Nuxt UI components and smooth animations
 - **📝 Content Management**: Dynamic content with Nuxt Content

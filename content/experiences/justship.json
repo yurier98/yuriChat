@@ -1,25 +1,39 @@
 {
   "title": {
     "en": "UI Designer",
-    "es": "UI Designer"
+    "es": "Diseñador UI",
+    "pt": "Designer de UI"
   },
-  "company": "JustShip (Proyecto Comunitario)",
+  "company": {
+    "en": "JustShip (community project)",
+    "es": "JustShip (proyecto comunitario)",
+    "pt": "JustShip (projeto comunitário)"
+  },
   "startDate": "2021-09",
   "endDate": "2022-01",
-  "location": "La Habana, Cuba",
+  "location": {
+    "en": "Havana, Cuba",
+    "es": "La Habana, Cuba",
+    "pt": "Havana, Cuba"
+  },
   "highlights": [
     {
       "en": "I collaborated on an agile community project focused on empowering developers and designers to build and launch product ideas quickly.",
-      "es": "Colaboré en un proyecto comunitario ágil enfocado en potenciar a desarrolladores y diseñadores para construir y lanzar ideas de producto de forma rápida."
+      "es": "Colaboré en un proyecto comunitario ágil enfocado en potenciar a desarrolladores y diseñadores para construir y lanzar ideas de producto de forma rápida.",
+      "pt": "Colaborei em um projeto comunitário ágil voltado a ajudar desenvolvedores e designers a construir e lançar ideias de produto rapidamente."
     },
     {
       "en": "I designed the platform's user interfaces, working in coordination with a multidisciplinary community team.",
-      "es": "Diseñé las interfaces de usuario de la plataforma, trabajando de manera coordinada con un equipo multidisciplinario de la comunidad."
+      "es": "Diseñé las interfaces de usuario de la plataforma, trabajando de manera coordinada con un equipo multidisciplinario de la comunidad.",
+      "pt": "Desenhei as interfaces da plataforma em conjunto com uma equipe multidisciplinar da comunidade."
     },
     {
       "en": "I gained hands-on experience in an agile, community-centered development environment, understanding the dynamics to accelerate turning ideas into minimum viable products (MVP).",
-      "es": "Adquirí experiencia práctica en un entorno de desarrollo ágil y centrado en la comunidad, comprendiendo las dinámicas para acelerar la materialización de ideas en productos mínimos viables (MVP)."
+      "es": "Adquirí experiencia práctica en un entorno de desarrollo ágil y centrado en la comunidad, comprendiendo las dinámicas para acelerar la materialización de ideas en productos mínimos viables (MVP).",
+      "pt": "Ganhei experiência prática em um ambiente ágil e centrado na comunidade, entendendo como acelerar a transformação de ideias em MVPs."
     }
   ],
-  "tags": ["MVP"]
+  "tags": [
+    "MVP"
+  ]
 }

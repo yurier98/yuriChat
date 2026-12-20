@@ -1,30 +1,44 @@
 {
   "title": {
     "en": "Fullstack Developer & AI Specialist",
-    "es": "Desarrollador Fullstack & Especialista en IA"
+    "es": "Desarrollador Fullstack & Especialista en IA",
+    "pt": "Desenvolvedor Fullstack & Especialista em IA"
   },
   "company": "Parque Científico Tecnológico de la Habana",
   "companyUrl": "https://www.3ce.cu",
   "startDate": "2025-01",
   "endDate": "2025-05",
-  "location": "La Habana, Cuba",
+  "location": {
+    "en": "Havana, Cuba",
+    "es": "La Habana, Cuba",
+    "pt": "Havana, Cuba"
+  },
   "highlights": [
     {
       "en": "I developed a peer-review model for the feasibility analysis of projects to be incubated at the Parque Científico Tecnológico de la Habana, which allowed the Park's Scientific Advisory Council to make quick, well-founded decisions based on the feasibility analyses of the project proposals to be incubated in the institution's ecosystem.",
-      "es": "Desarrollé un modelo de revisión por pares para el análisis de factibilidad de proyectos a incubar en el Parque Científico Tecnológico de la Habana, el cual permitió al Consejo Científico Asesor del Parque tomar decisiones rápidas y fundamentadas en los análisis de factibilidad de las propuestas de proyectos a incubar en el ecosistema de la institución."
+      "es": "Desarrollé un modelo de revisión por pares para el análisis de factibilidad de proyectos a incubar en el Parque Científico Tecnológico de la Habana, el cual permitió al Consejo Científico Asesor del Parque tomar decisiones rápidas y fundamentadas en los análisis de factibilidad de las propuestas de proyectos a incubar en el ecosistema de la institución.",
+      "pt": "Desenvolvi um modelo de revisão por pares para analisar a viabilidade de projetos a incubar no Parque Científico Tecnológico de Havana, permitindo ao Conselho Científico Consultivo decidir de forma rápida e fundamentada."
     },
     {
       "en": "I developed and integrated Retrieval-Augmented Generation (RAG) systems using Supabase as a vector database, enabling the efficient storage and retrieval of embeddings for precise contextual responses.",
-      "es": "Desarrollé e integré sistemas de Generación Aumentada por Recuperación (RAG) utilizando Supabase como base de datos vectorial, permitiendo el almacenamiento y la recuperación eficiente de embeddings para respuestas contextuales precisas."
+      "es": "Desarrollé e integré sistemas de Generación Aumentada por Recuperación (RAG) utilizando Supabase como base de datos vectorial, permitiendo el almacenamiento y la recuperación eficiente de embeddings para respuestas contextuales precisas.",
+      "pt": "Desenvolvi e integrei sistemas de RAG (Retrieval-Augmented Generation) com Supabase como banco vetorial, armazenando e recuperando embeddings para respostas contextuais precisas."
     },
     {
       "en": "I led the Prompt Engineering phase to optimize the interaction between the user and the LLMs, ensuring the system's responses maintained high standards of relevance, technical accuracy and coherence.",
-      "es": "Lideré la fase de Ingeniería de Prompts para optimizar la interacción entre el usuario y los LLMs, garantizando que las respuestas del sistema mantuvieran altos estándares de relevancia, precisión técnica y coherencia."
+      "es": "Lideré la fase de Ingeniería de Prompts para optimizar la interacción entre el usuario y los LLMs, garantizando que las respuestas del sistema mantuvieran altos estándares de relevancia, precisión técnica y coherencia.",
+      "pt": "Liderei a fase de engenharia de prompts para otimizar a interação entre usuários e LLMs, mantendo alto padrão de relevância, precisão técnica e coerência."
     },
     {
       "en": "I implemented AI workflows that connect the reactive frontend with real-time databases, facilitating a smooth user experience when processing large volumes of technical information.",
-      "es": "Implementé flujos de trabajo de IA que conectan el frontend reactivo con bases de datos en tiempo real, facilitando una experiencia de usuario fluida en el procesamiento de grandes volúmenes de información técnica."
+      "es": "Implementé flujos de trabajo de IA que conectan el frontend reactivo con bases de datos en tiempo real, facilitando una experiencia de usuario fluida en el procesamiento de grandes volúmenes de información técnica.",
+      "pt": "Implementei fluxos de IA que conectam o frontend reativo a bancos de dados em tempo real, com uma experiência fluida no processamento de grandes volumes de informação técnica."
     }
   ],
-  "tags": ["RAG", "Supabase", "LLM", "Prompt Engineering"]
+  "tags": [
+    "RAG",
+    "Supabase",
+    "LLM",
+    "Prompt Engineering"
+  ]
 }

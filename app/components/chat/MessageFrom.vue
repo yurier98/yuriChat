@@ -22,6 +22,7 @@ const props = defineProps<{
 }>()
 
 const { locale, t } = useI18n({ useScope: 'global' })
+const localePath = useLocalePath()
 const formatDate = computed(() => useDateFormat(props.message.createdAt, 'D MMMM YYYY, HH:mm', { locales: locale.value ?? 'en' }).value)
 
 const componentMap: Record<ChatType, Component | undefined> = {
@@ -83,7 +84,7 @@ const hasDynamicComponent = computed(() => Boolean(dynamicComponent.value))
               <div class="mt-3 inline-flex items-center gap-1 overflow-hidden rounded-full bg-black/5 p-1 dark:bg-white/10">
                 <UButton
                   :label="t('tool.projects.link')"
-                  to="/projects"
+                  :to="localePath('/projects')"
                   icon="i-ph-code-duotone"
                   variant="ghost"
                   color="primary"
@@ -93,7 +94,7 @@ const hasDynamicComponent = computed(() => Boolean(dynamicComponent.value))
                 <div class="h-5 w-px bg-black/10 dark:bg-white/15" />
                 <UButton
                   :label="t('tool.writings.link')"
-                  to="/writings"
+                  :to="localePath('/writings')"
                   icon="i-ph-books-duotone"
                   variant="ghost"
                   color="primary"

@@ -60,7 +60,7 @@ export default defineNuxtConfig({
   site: {
     url: siteUrl,
     name: 'Yurier Herrera',
-    description: 'Software engineer and entrepreneur building user-centered, AI-assisted digital products.',
+    description: 'Digital product architect building AI-powered products with judgment: software architecture, project management and leadership.',
   },
 
   schemaOrg: {
@@ -77,8 +77,17 @@ export default defineNuxtConfig({
 
       // Profile Information, if applicable
       image: '/profile.webp',
-      description: 'Software engineer and entrepreneur building user-centered digital products with AI and automation.',
-      jobTitle: 'Software Engineer & Entrepreneur',
+      description: 'Digital product architect who designs and builds AI-powered products: software architecture, project management, leadership and teaching.',
+      jobTitle: 'Digital Product Architect',
+      knowsAbout: [
+        'Artificial intelligence',
+        'Software architecture',
+        'Project management',
+        'Computer vision',
+        'Augmented reality',
+        'Product design',
+      ],
+      knowsLanguage: ['es', 'en', 'pt-BR'],
       url: siteUrl,
       sameAs: [
         'https://github.com/yurier98',
@@ -147,22 +156,29 @@ export default defineNuxtConfig({
 
   // Nuxt I18N
   i18n: {
-    strategy: 'no_prefix',
+    strategy: 'prefix_except_default',
     baseUrl: siteUrl,
     locales: [
       {
-        label: 'English',
         code: 'en',
         language: 'en-US',
-        icon: 'i-twemoji-flag-united-kingdom',
+        name: 'English',
+        icon: 'i-twemoji-flag-united-states',
         file: 'en.json',
       },
       {
-        label: 'Español',
         code: 'es',
         language: 'es-ES',
+        name: 'Español',
         icon: 'i-twemoji-flag-spain',
         file: 'es.json',
+      },
+      {
+        code: 'pt',
+        language: 'pt-BR',
+        name: 'Português (Brasil)',
+        icon: 'i-twemoji-flag-brazil',
+        file: 'pt.json',
       },
     ],
     defaultLocale: 'en',
@@ -192,7 +208,7 @@ export default defineNuxtConfig({
       nodeCompat: true,
     },
     prerender: {
-      routes: ['/'],
+      routes: ['/', '/es', '/pt'],
       crawlLinks: true,
     },
   },

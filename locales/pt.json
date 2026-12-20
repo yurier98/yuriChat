@@ -1,0 +1,256 @@
+{
+  "main": {
+    "question": "Ótimo! Conte um pouco mais sobre você.",
+    "intro": "Sou Yurier Herrera, arquiteto de produtos digitais.{space} Transformo problemas de negócio em software com inteligência artificial, e com critério para decidir o que construir, como desenhar a arquitetura e quando não usar IA.{space} Eu já criava visão computacional e realidade aumentada antes do boom da IA generativa, e fui professor de Engenharia de Software e Gestão de Projetos. Se a sua empresa quer resultados reais com IA, vamos conversar.",
+    "visitor": "Oi Yurier, o que você pode fazer pela minha empresa?",
+    "ready": "Visão de produto, arquitetura de software, IA e automação, e liderança para o time entregar. Comece pelos meus projetos e artigos, ou pergunte o que quiser no dock de mensagens. {links}",
+    "about": "Sou Yurier Herrera, arquiteto de produtos digitais. Combino arquitetura de software (Django, APIs REST, web e mobile), IA aplicada (RAG, sistemas multiagente, visão computacional), gestão de projetos (Scrum, PMBOK) e liderança. Levo pensamento crítico, comunicação clara e autogestão a cada produto.{space} Explore: {links}",
+    "powered": "Feito com Nuxt"
+  },
+  "palette": {
+    "clear": {
+      "cancel": "Cancelar",
+      "submit": "Excluir",
+      "title": "Tem certeza de que quer excluir esta conversa?",
+      "description": "Esta ação não pode ser desfeita."
+    },
+    "cmd": {
+      "placeholder": "Use as setas para navegar pelas sugestões. Pressione Enter para enviar.",
+      "send": "Enviar mensagem",
+      "sending": "Enviando...",
+      "chat": "Chat",
+      "writings": "Artigos",
+      "projects": "Projetos"
+    },
+    "tooltip": {
+      "send": "Enviar uma mensagem sugerida",
+      "clear": "Excluir todas as mensagens",
+      "theme": "Mudar o tema",
+      "language": "Mudar o idioma",
+      "chat": "Voltar ao chat",
+      "writings": "Ler mais artigos",
+      "projects": "Descobrir outros projetos",
+      "back": "Voltar"
+    }
+  },
+  "command": {
+    "actions": "Componentes",
+    "about_person": "Mais sobre Yurier",
+    "interface": "Interface",
+    "theme": {
+      "label": "Mudar tema",
+      "prompt": "Como posso mudar o tema?"
+    },
+    "weather": {
+      "label": "Clima",
+      "prompt": "Como está o tempo onde o Yurier mora?"
+    },
+    "location": {
+      "label": "Localização",
+      "prompt": "Onde o Yurier está?"
+    },
+    "language": {
+      "label": "Mudar idioma",
+      "prompt": "Como posso mudar o idioma do chat?"
+    },
+    "activity": {
+      "label": "Atividade",
+      "prompt": "O que você está fazendo agora?"
+    },
+    "projects": {
+      "label": "Projetos",
+      "prompt": "Fale sobre seus projetos."
+    },
+    "writings": {
+      "label": "Artigos",
+      "prompt": "Quais são seus artigos mais recentes?"
+    },
+    "experiences": {
+      "label": "Experiência",
+      "prompt": "Que experiências você tem na carreira?"
+    },
+    "education": {
+      "label": "Formação e certificações",
+      "prompt": "Qual é a sua formação?"
+    },
+    "skills": {
+      "label": "Habilidades",
+      "prompt": "Quais são suas habilidades?"
+    },
+    "resume": {
+      "label": "Currículo",
+      "prompt": "Pode me enviar seu currículo?"
+    },
+    "contact": {
+      "label": "Contato",
+      "prompt": "Como posso falar com você?"
+    },
+    "hobbies": {
+      "label": "Hobbies e paixões",
+      "prompt": "Quais são seus hobbies e interesses?"
+    },
+    "credits": {
+      "label": "Créditos",
+      "prompt": "Como este chat foi feito?"
+    }
+  },
+  "chat": {
+    "state": {
+      "thinking": "Pensando...",
+      "fetching": "Buscando os dados...",
+      "generating": "Gerando o componente...",
+      "checking": "Consultando o currículo...",
+      "done": "Pronto!"
+    },
+    "welcome": "Olá, mundo!",
+    "ask": "Pergunte o que quiser sobre Yurier Herrera"
+  },
+  "tool": {
+    "language": {
+      "change": "Mudar idioma",
+      "response": {
+        "control": "Coloquei o seletor de idioma abaixo para você mudar direto.",
+        "choose": "Escolha inglês, espanhol ou português",
+        "kbd": "Pressione {kbd} no teclado"
+      }
+    },
+    "activity": {
+      "offline": "Estou offline no momento. Volte mais tarde para ver no que estou trabalhando. {maths}",
+      "working": "Estou online! Veja abaixo no que estou trabalhando.",
+      "idling": "Estou ocioso, com o {editor} rodando em segundo plano.",
+      "maths": "Provavelmente estou programando ou pensando em um produto novo.",
+      "response": "No que estou trabalhando agora:",
+      "tooltip": {
+        "online": "Estou online 👋",
+        "offline": "Estou offline 🫥",
+        "idling": "Estou dormindo 😴"
+      },
+      "started": "Começou {ago}, em {date} às {hour}",
+      "secret": "Projeto secreto"
+    },
+    "location": "Atualmente moro em {location}. Veja mais detalhes abaixo.",
+    "contact": "Quer conversar sobre seu produto ou seu time? Fale comigo por aqui:",
+    "duplicated": {
+      "title": "⚠️ Detectei mensagens duplicadas",
+      "description": "Removi as mais antigas para deixar o app mais leve."
+    },
+    "theme": {
+      "switch": "Mudar tema",
+      "light": "Claro",
+      "dark": "Escuro",
+      "response": {
+        "control": "Coloquei o controle de tema abaixo para você mudar direto.",
+        "choose": "Escolha Claro (ícone de sol) ou Escuro (ícone de lua)",
+        "kbd": "Pressione {kbd} no teclado"
+      }
+    },
+    "weather": {
+      "main": "Tempo",
+      "powered_by": "Dados da Open-Meteo",
+      "low": "Mín.",
+      "high": "Máx.",
+      "humidity": "Umidade",
+      "feels_like": "Sensação",
+      "wind": "Vento",
+      "condition": {
+        "clear": "Céu limpo",
+        "partlyCloudy": "Parcialmente nublado",
+        "cloudy": "Nublado",
+        "fog": "Neblina",
+        "drizzle": "Garoa",
+        "rain": "Chuva",
+        "showers": "Pancadas de chuva",
+        "snow": "Neve",
+        "thunderstorm": "Tempestade",
+        "unknown": "Sem dados"
+      },
+      "error": {
+        "title": "Não foi possível carregar o tempo",
+        "description": "Tente novamente"
+      }
+    },
+    "projects": {
+      "main": "Produtos que arquitetei e construí: uma plataforma nacional de gestão de ciência e inovação, uma plataforma colaborativa de conhecimento validada com mais de 60 estudantes simultâneos, uma extensão do VS Code com mais de 4.400 downloads e experimentos com IA.{space} Estes são os que mais me orgulham; veja todos na página de {projects}.",
+      "link": "Projetos"
+    },
+    "writings": {
+      "main": "Escrevo sobre arquitetura de software, IA e produto.{space} Aqui estão os dois artigos mais recentes; todos estão na página de {writings}.",
+      "link": "Artigos"
+    },
+    "hobbies": "Além da programação e dos meus projetos, dedico boa parte do tempo livre às minhas paixões: esporte, música, viagens e momentos com amigos. O esporte me ensina disciplina e perseverança, a música alimenta a criatividade e viajar me abre a outras culturas e formas de pensar.\nEssas paixões me ajudam a manter o equilíbrio e reforçam o que levo para o trabalho: curiosidade, compromisso, autonomia e vontade constante de melhorar.",
+    "credits": {
+      "made": "Este site foi feito com {nuxt} e publicado na {host}",
+      "heart": "Feito com ❤️ e muita reflexão.",
+      "chat": "Esta interface de conversa foi criada para facilitar a exploração do portfólio.",
+      "copyrights": "© {year} Yurier Herrera - Todos os direitos reservados.",
+      "thank": "Obrigado por visitar meu portfólio.",
+      "message": "Deixe uma mensagem, sugestão, comentário ou só um oi: tudo é bem-vindo!",
+      "tooltip": "Meu agente de IA"
+    },
+    "resume": {
+      "main": "Aqui está meu currículo. Baixe em PDF:",
+      "uploaded": "Enviado",
+      "files": {
+        "en": "Versão em inglês",
+        "pdf": "Arquivo PDF"
+      }
+    },
+    "skills": "Tecnologias, ferramentas, metodologias e competências que aplico ao arquitetar produtos e liderar projetos.",
+    "experiences": {
+      "main": "Docência, gestão de projetos, arquitetura e desenvolvimento de produto: cada etapa somou critério, não apenas ferramentas.",
+      "today": "Hoje"
+    },
+    "education": {
+      "main": "Minha formação acadêmica e certificações, da graduação a cursos especializados.",
+      "degree": "Graduação",
+      "certification": "Certificação",
+      "course": "Curso",
+      "credential": "Ver credencial"
+    },
+    "map": {
+      "title": "No mapa",
+      "osm": "Ver no OpenStreetMap",
+      "google": "Ver no Google Maps"
+    }
+  },
+  "error": {
+    "main": "Parece que você se perdeu, vamos voltar à",
+    "redirect": "página inicial"
+  },
+  "post": {
+    "footer": {
+      "thanks": "Obrigado por ler! Meu nome é {name} e adoro escrever sobre inteligência artificial, arquitetura de software e produto. {jump} Programo e construo produtos há anos, e aprendo algo novo todos os dias. {jump} Compartilho aqui porque materiais claros e práticos fazem diferença. {jump} Espero que tenha sido útil. Se foi, {comment}, ajuda muito!",
+      "comment": "considere compartilhar"
+    },
+    "link": {
+      "copied": "Link copiado",
+      "copy": "Copiar link"
+    },
+    "top": "Voltar ao topo"
+  },
+  "writings": {
+    "description": "Reflexões sobre programação, IA, produto e empreendedorismo, das mais recentes às mais antigas.",
+    "title": "Artigos sobre arquitetura de software, IA e produto",
+    "back": "Voltar aos artigos"
+  },
+  "projects": {
+    "description": "Produtos reais e experimentos: de uma plataforma nacional de gestão científica a visão computacional, realidade aumentada e ferramentas para desenvolvedores.",
+    "title": "Produtos e projetos",
+    "back": "Voltar aos projetos"
+  },
+  "share": {
+    "label": "Compartilhar",
+    "x": "Compartilhar no X",
+    "linkedin": "Compartilhar no LinkedIn",
+    "whatsapp": "Compartilhar no WhatsApp",
+    "telegram": "Compartilhar no Telegram",
+    "copy": "Copiar link",
+    "copied": "Link copiado!"
+  },
+  "seo": {
+    "title": "Yurier Herrera — Arquiteto de Produtos Digitais com IA",
+    "description": "Arquiteto de produtos digitais com IA e critério: arquitetura de software, gestão de projetos e liderança. Ex-professor universitário. Vamos conversar.",
+    "projects": "Projetos — Yurier Herrera",
+    "writings": "Artigos — Yurier Herrera"
+  }
+}

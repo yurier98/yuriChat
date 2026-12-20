@@ -2,6 +2,7 @@
 const { data: experiences } = await useAsyncData('experiences', async () => await queryCollection('experiences').all())
 
 const { t, locale } = useI18n({ useScope: 'global' })
+const localized = useLocalized()
 
 const sortedExperiences = computed(() => [
   ...(experiences.value ?? []),
@@ -17,12 +18,6 @@ const sortedExperiences = computed(() => [
   }
   return new Date(b.endDate).getTime() - new Date(a.endDate).getTime()
 }))
-
-function getLanguageForText(text: { en: string, es: string }) {
-  return locale.value === 'en'
-    ? text.en
-    : text.es
-}
 
 function formatDate(date: string) {
   const [yearStr, monthStr, dayStr] = date.split('-')
@@ -83,7 +78,7 @@ function formatDateRange(entry: { startDate?: string, endDate?: string }) {
             </div>
             <div class="flex-1 min-w-0">
               <h3 class="text-base font-semibold text-gray-900 dark:text-white">
-                {{ getLanguageForText(entry.title) }}
+                {{ localized(entry.title) }}
               </h3>
               <NuxtLink
                 v-if="entry.companyUrl"
@@ -92,10 +87,10 @@ function formatDateRange(entry: { startDate?: string, endDate?: string }) {
                 rel="noopener noreferrer"
                 class="text-sm text-blue-600 hover:text-blue-600/80"
               >
-                {{ entry.company }}
+                {{ localized(entry.company) }}
               </NuxtLink>
               <p v-else class="text-sm text-gray-600 dark:text-gray-300">
-                {{ entry.company }}
+                {{ localized(entry.company) }}
               </p>
             </div>
           </div>
@@ -114,7 +109,7 @@ function formatDateRange(entry: { startDate?: string, endDate?: string }) {
               <div v-if="entry.location" class="ml-auto flex items-start gap-2">
                 <UIcon name="i-ph-map-pin-duotone" class="text-blue-600 mt-0.5" />
                 <p class="text-sm text-gray-600 dark:text-gray-300">
-                  {{ entry.location }}
+                  {{ localized(entry.location) }}
                 </p>
               </div>
             </div>
@@ -122,7 +117,7 @@ function formatDateRange(entry: { startDate?: string, endDate?: string }) {
             <ul v-if="entry.highlights && entry.highlights.length" class="space-y-1.5">
               <li v-for="(highlight, index) in entry.highlights" :key="index" class="flex gap-2">
                 <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-600" />
-                <span class="text-sm text-gray-600 dark:text-gray-300">{{ getLanguageForText(highlight) }}</span>
+                <span class="text-sm text-gray-600 dark:text-gray-300">{{ localized(highlight) }}</span>
               </li>
             </ul>
 

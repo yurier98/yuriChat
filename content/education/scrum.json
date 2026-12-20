@@ -1,6 +1,10 @@
 {
   "kind": "certification",
-  "title": { "en": "SCRUM Certification", "es": "Certificación SCRUM" },
+  "title": {
+    "en": "SCRUM Certification",
+    "es": "Certificación SCRUM",
+    "pt": "Certificação Scrum"
+  },
   "institution": "CertiProf",
   "institutionUrl": "https://certiprof.com/",
   "endDate": "2020"

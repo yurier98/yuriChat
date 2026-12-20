@@ -1,3 +1,5 @@
+import type { LocaleCode } from './locale'
+
 type TimeUnit = (n: number, past?: boolean) => string
 type TimeFormatter = (n: string) => string
 
@@ -32,7 +34,7 @@ function createSimpleTimeUnit(unit: string): TimeUnit {
     : ''}`
 }
 
-export const activityMessages: Record<'en' | 'es', ActivityMessages> = {
+export const activityMessages: Record<LocaleCode, ActivityMessages> = {
   en: {
     justNow: 'just now',
     past: (n: string) => /\d/.test(n)
@@ -69,6 +71,31 @@ export const activityMessages: Record<'en' | 'es', ActivityMessages> = {
       : `${n} días`,
     week: (n: number, past = true) => n === 1
       ? (past ? 'la semana pasada' : 'la próxima semana')
+      : `${n} semanas`,
+    hour: createSimpleTimeUnit('hora'),
+    minute: createSimpleTimeUnit('minuto'),
+    second: createSimpleTimeUnit('segundo'),
+    invalid: '',
+  },
+  pt: {
+    justNow: 'agora mesmo',
+    past: (n: string) => /\d/.test(n)
+      ? `há ${n}`
+      : n,
+    future: (n: string) => /\d/.test(n)
+      ? `em ${n}`
+      : n,
+    month: (n: number, past = true) => n === 1
+      ? (past ? 'no mês passado' : 'no próximo mês')
+      : `${n} meses`,
+    year: (n: number, past = true) => n === 1
+      ? (past ? 'no ano passado' : 'no próximo ano')
+      : `${n} anos`,
+    day: (n: number, past = true) => n === 1
+      ? (past ? 'ontem' : 'amanhã')
+      : `${n} dias`,
+    week: (n: number, past = true) => n === 1
+      ? (past ? 'na semana passada' : 'na próxima semana')
       : `${n} semanas`,
     hour: createSimpleTimeUnit('hora'),
     minute: createSimpleTimeUnit('minuto'),

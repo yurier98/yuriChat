@@ -17,12 +17,12 @@ const year = ref(useNow().value.getFullYear())
           class="px-0"
         />
       </template>
-      <template #cloudflare>
+      <template #host>
         <UButton
-          label="Cloudflare"
-          trailing-icon="i-logos-cloudflare-icon"
+          label="Vercel"
+          trailing-icon="i-logos-vercel-icon"
           variant="link"
-          to="https://cloudflare.com"
+          to="https://vercel.com"
           target="_blank"
           class="px-0"
         />

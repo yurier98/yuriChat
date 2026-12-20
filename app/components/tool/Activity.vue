@@ -105,7 +105,7 @@ const getActivity = computed(() => {
       <ClientOnly>
         <UCard v-if="getActivity" variant="outline" class="md:max-w-1/2 m-1 shadow-sm bg-white dark:bg-neutral-900" :ui="{ body: 'flex gap-8 items-center' }">
           <UIcon
-            :name="IDEs.find(ide => ide.name === getActivity.name)?.icon ?? 'i-ph-code-duotone'"
+            :name="IDEs.find(ide => ide.name === getActivity?.name)?.icon ?? 'i-ph-code-duotone'"
             size="64"
           />
           <div class="">
@@ -113,7 +113,7 @@ const getActivity = computed(() => {
               {{ getActivity.name }}
             </div>
             <div v-if="isActive">
-              {{ getActivity.state.split(' ').map((word: string) => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase()).join(' ') }}
+              {{ getActivity?.state.split(' ').map((word: string) => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase()).join(' ') }}
             </div>
             <div>{{ getActivity.project }}</div>
           </div>

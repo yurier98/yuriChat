@@ -1,7 +1,9 @@
 <script lang="ts" setup>
 const { locale, t } = useI18n({ useScope: 'global' })
 
-const { data: writings } = await useAsyncData('writings-index', async () => await queryCollection('writings').order('publishedAt', 'DESC').select('title', 'description', 'id', 'publishedAt', 'tags', 'slug').limit(2).all())
+const { data: writings } = await useAsyncData('writings-index', async () => await queryCollection('writings').order('publishedAt', 'DESC').select('title', 'description', 'id', 'publishedAt', 'tags', 'slug', 'locale').all())
+const localizedWritings = computed(() => pickByLocale(writings.value ?? [], locale.value).slice(0, 2))
+const localePath = useLocalePath()
 const formatDate = (date: string) => useDateFormat(new Date(date), 'DD MMMM YYYY', { locales: locale.value ?? 'en' })
 </script>
 
@@ -16,7 +18,7 @@ const formatDate = (date: string) => useDateFormat(new Date(date), 'DD MMMM YYYY
             variant="link"
             size="lg"
             trailing-icon="i-ph-books-duotone"
-            to="/writings"
+            :to="localePath('/writings')"
             class="cursor-pointer px-0 py-0.5"
           />
         </template>
@@ -25,9 +27,9 @@ const formatDate = (date: string) => useDateFormat(new Date(date), 'DD MMMM YYYY
         </template>
       </i18n-t>
     </div>
-    <div v-if="writings" class="m-1 my-4 flex flex-col gap-4">
-      <div v-for="writing in writings" :key="writing.id">
-        <NuxtLink :to="`/writings/${writing.slug}`">
+    <div v-if="localizedWritings.length" class="m-1 my-4 flex flex-col gap-4">
+      <div v-for="writing in localizedWritings" :key="writing.id">
+        <NuxtLink :to="localePath(`/writings/${writing.slug}`)">
           <UCard variant="subtle" class="shadow-sm bg-white dark:bg-neutral-900 hover:bg-neutral-100 dark:hover:bg-black duration-300">
             <h1 class="text-xl font-medium">
               {{ writing.title }}

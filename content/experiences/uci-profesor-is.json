@@ -1,38 +1,53 @@
 {
   "title": {
     "en": "Lecturer in Software Engineering",
-    "es": "Profesor de Ingeniería de Software"
+    "es": "Profesor de Ingeniería de Software",
+    "pt": "Professor de Engenharia de Software"
   },
   "company": "Universidad de las Ciencias Informáticas",
   "companyUrl": "https://www.uci.cu",
   "startDate": "2022-09",
   "endDate": "2025-12",
-  "location": "La Habana, Cuba",
+  "location": {
+    "en": "Havana, Cuba",
+    "es": "La Habana, Cuba",
+    "pt": "Havana, Cuba"
+  },
   "highlights": [
     {
       "en": "I taught Software Engineering lectures, training future professionals with a practical focus on the complete software development life cycle.",
-      "es": "Impartí conferencias de Ingeniería de Software, formando a futuros profesionales con un enfoque práctico en el ciclo de vida completo del desarrollo de software."
+      "es": "Impartí conferencias de Ingeniería de Software, formando a futuros profesionales con un enfoque práctico en el ciclo de vida completo del desarrollo de software.",
+      "pt": "Ministrei aulas de Engenharia de Software, formando profissionais com foco prático no ciclo de vida completo do desenvolvimento."
     },
     {
       "en": "I designed and taught syllabi on development methodologies, requirements analysis, software architecture, quality management (QA) and software maintenance.",
-      "es": "Diseñé y enseñé temarios sobre metodologías de desarrollo, análisis de requisitos, arquitectura de software, gestión de calidad (QA) y mantenimiento de software."
+      "es": "Diseñé y enseñé temarios sobre metodologías de desarrollo, análisis de requisitos, arquitectura de software, gestión de calidad (QA) y mantenimiento de software.",
+      "pt": "Criei e ensinei o conteúdo sobre metodologias de desenvolvimento, análise de requisitos, arquitetura de software, qualidade (QA) e manutenção."
     },
     {
       "en": "I guided students in practical projects, mentoring the application of theory to real cases and the use of UML and data modeling for system specification.",
-      "es": "Guié a estudiantes en proyectos prácticos, tutorizando la aplicación de teoría a casos reales y el uso de UML y modelado de datos para la especificación de sistemas."
+      "es": "Guié a estudiantes en proyectos prácticos, tutorizando la aplicación de teoría a casos reales y el uso de UML y modelado de datos para la especificación de sistemas.",
+      "pt": "Orientei estudantes em projetos práticos, aplicando a teoria a casos reais com UML e modelagem de dados."
     },
     {
       "en": "I led workshops on project management and systems analysis, developing communication skills for aligning teams and stakeholders.",
-      "es": "Lideré talleres sobre gestión de proyectos y análisis de sistemas, desarrollando habilidades de comunicación para la alineación de equipos y stakeholders."
+      "es": "Lideré talleres sobre gestión de proyectos y análisis de sistemas, desarrollando habilidades de comunicación para la alineación de equipos y stakeholders.",
+      "pt": "Conduzi oficinas de gestão de projetos e análise de sistemas, desenvolvendo a comunicação para alinhar equipes e stakeholders."
     },
     {
       "en": "I taught the best practices of modern software engineering, with a focus on applying design patterns to create robust architectures.",
-      "es": "Instruí en las mejores prácticas de la ingeniería de software moderna, con un enfoque en la aplicación de patrones de diseño para la creación de arquitecturas robustas."
+      "es": "Instruí en las mejores prácticas de la ingeniería de software moderna, con un enfoque en la aplicación de patrones de diseño para la creación de arquitecturas robustas.",
+      "pt": "Ensinei boas práticas de engenharia de software moderna, com foco em padrões de projeto para arquiteturas robustas."
     },
     {
       "en": "I taught workshops for students and specialists from development centers on engineering methodologies and artifacts in software development.",
-      "es": "Impartí talleres a estudiantes y especialistas de centros de desarrollo sobre metodologías y artefactos ingenieriles en el desarrollo de software."
+      "es": "Impartí talleres a estudiantes y especialistas de centros de desarrollo sobre metodologías y artefactos ingenieriles en el desarrollo de software.",
+      "pt": "Ministrei oficinas para estudantes e especialistas de centros de desenvolvimento sobre metodologias e artefatos de engenharia de software."
     }
   ],
-  "tags": ["UML", "QA", "Design Patterns"]
+  "tags": [
+    "UML",
+    "QA",
+    "Design Patterns"
+  ]
 }

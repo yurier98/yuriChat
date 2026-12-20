@@ -1,25 +1,36 @@
 {
   "title": {
     "en": "UX/UI Designer",
-    "es": "UX/UI Designer"
+    "es": "Diseñador UX/UI",
+    "pt": "Designer UX/UI"
   },
   "company": "Freelancer",
   "startDate": "2025-09",
   "endDate": "2025-11",
-  "location": "La Habana, Cuba",
+  "location": {
+    "en": "Havana, Cuba",
+    "es": "La Habana, Cuba",
+    "pt": "Havana, Cuba"
+  },
   "highlights": [
     {
       "en": "I led user research and flow design to create an intuitive experience in a multi-feature environment (top-ups, promotions, user management and sales).",
-      "es": "Lideré la investigación de usuario y el diseño de flujos para crear una experiencia intuitiva en un entorno de múltiples funcionalidades (recargas, promociones, gestión de usuarios y ventas)."
+      "es": "Lideré la investigación de usuario y el diseño de flujos para crear una experiencia intuitiva en un entorno de múltiples funcionalidades (recargas, promociones, gestión de usuarios y ventas).",
+      "pt": "Conduzi a pesquisa com usuários e o desenho de fluxos para criar uma experiência intuitiva em um ambiente com várias funcionalidades (recargas, promoções, gestão de usuários e vendas)."
     },
     {
       "en": "I designed and prototyped the complete application interface in Figma, including the product management, promotions and user modules and the sales dashboard.",
-      "es": "Diseñé y prototipé en Figma la interfaz completa de la aplicación, incluyendo los módulos de gestión de productos, promociones, usuarios y el dashboard de ventas."
+      "es": "Diseñé y prototipé en Figma la interfaz completa de la aplicación, incluyendo los módulos de gestión de productos, promociones, usuarios y el dashboard de ventas.",
+      "pt": "Desenhei e prototipei no Figma a interface completa do aplicativo, incluindo os módulos de produtos, promoções, usuários e o painel de vendas."
     },
     {
       "en": "I created a consistent design system that unified the visual and functional experience across all application modules.",
-      "es": "Creé un sistema de diseño consistente que unificó la experiencia visual y funcional en todos los módulos de la aplicación."
+      "es": "Creé un sistema de diseño consistente que unificó la experiencia visual y funcional en todos los módulos de la aplicación.",
+      "pt": "Criei um design system consistente que unificou a experiência visual e funcional em todos os módulos."
     }
   ],
-  "tags": ["Figma", "Design System"]
+  "tags": [
+    "Figma",
+    "Design System"
+  ]
 }

@@ -17,7 +17,13 @@ tags:
   - Gestión de Alquileres
 ---
 
-# GoyRENT
+# GoYRENT
+
+> **Problema:** poca visibilidad de los productos, pedidos desorganizados e inventario difícil de controlar.
+>
+> **Decisión:** una plataforma SaaS de microservicios, con Django en el backend y Nuxt en el frontend.
+>
+> **Resultado:** visibilidad de productos, reservas en línea, gestión de pedidos e inventario en un solo lugar.
 
 GoYRENT es una plataforma de software como servicio (SaaS) diseñada para gestionar alquileres y préstamos de productos y servicios. A través de una interfaz intuitiva y herramientas avanzadas, GoYRENT permite a las empresas optimizar la conexión entre proveedores y clientes, mejorando la eficiencia y eficacia en el proceso de alquiler.
 
@@ -27,24 +33,7 @@ GoYRENT es una plataforma de software como servicio (SaaS) diseñada para gestio
 
 ## ⚒️ Tech Stack
 
-- [Python](https://www.python.org/)
-- [GitLab](https://github.com/)
-
-- **UI** → [Vue.js](https://vuejs.org/): A progressive JavaScript framework for building interactive interfaces.
-- **Framework** → [Nuxt](https://nuxt.com/): A powerful full-stack framework built on Vue, perfect for modern web apps.
-- **Content System** → [Nuxt Content](https://content.nuxtjs.org/): File-based CMS to manage blog posts and pages using Markdown.
-- **Design System** → [Nuxt UI](https://nuxtui.com/): Fully styled, customizable UI components tailored for Nuxt.
-- **CMS & Editing** → [Nuxt Studio](https://nuxt.studio): Visual editing and content management integrated with Nuxt Content.
-- **Language** → [TypeScript](https://www.typescriptlang.org/): A statically typed superset of JavaScript.
-- **Styling** → [Sass](https://sass-lang.com/) & [Tailwind CSS](https://tailwindcss.com/): Utility-first CSS framework enhanced with SCSS flexibility.
-- **Deployment** → [NuxtHub](https://hub.nuxt.com/): Cloudflare-powered platform for fast, scalable Nuxt app deployment.
-- **Package Manager** → [pnpm](https://pnpm.io/): A fast, disk-efficient package manager for JavaScript/TypeScript projects.
-- **Linter** → [ESLint](https://eslint.org/): A tool for identifying and fixing problems in JavaScript/TypeScript code.
-- **ORM** → [Drizzle ORM](https://orm.drizzle.team/): A lightweight, type-safe ORM for TypeScript.
-- **Validation** → [Zod](https://zod.dev/): A TypeScript-first schema declaration and validation library with full static type inference.
-- **Deployment** → [NuxtHub](https://hub.nuxt.com/): A platform to deploy and scale Nuxt apps globally with minimal latency and full-stack capabilities.
-
-## ⚒️ Tech Stack
+**Lenguaje y repositorio** → [Python](https://www.python.org/) y [GitLab](https://gitlab.com/)
 
 **Backend Framework** → [Django](https://www.djangoproject.com/)
 Framework de Python de alto nivel para el desarrollo rápido y limpio del backend.

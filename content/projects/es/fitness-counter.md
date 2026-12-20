@@ -18,6 +18,12 @@ tags:
 ---
 # Fitness Counter: Contador Automático de Ejercicios usando Visión por Computadora
 
+> **Problema:** llevar la cuenta de las repeticiones mientras se hace ejercicio.
+>
+> **Decisión:** detectar la postura con MediaPipe Pose y contar a partir de los ángulos articulares, usando solo una cámara web.
+>
+> **Resultado:** una aplicación que cuenta flexiones, sentadillas, abdominales y elevaciones de pierna en tiempo real, aceptando un margen de error del 5% a cambio de estabilidad. Construida en 2021, antes del auge de la IA generativa.
+
 ## Introducción
 
 El seguimiento preciso de ejercicios físicos es un desafío común tanto para atletas como para personas en proceso de rehabilitación. En 2021, desarrollé **Fitness Counter**, una aplicación que utiliza visión por computadora para contar automáticamente repeticiones de ejercicios mediante el análisis de posturas corporales en tiempo real.
@@ -72,7 +78,7 @@ Crear un sistema que:
 * Prevención de lesiones por sedentarismo
 * Gamificación del fitness laboral
 
-## Conclusiones:
+## Conclusiones
 
 *   **La UX es fundamental desde el inicio:** Un algoritmo preciso es inútil si la interfaz no le da feedback claro al usuario. Un simple indicador de "detectado" vs "no detectado" mejoró la experiencia enormemente.
 *   **Menos es más:** Mi primer diseño con muchos gestos complejos falló. Reducir la interacción a lo esencial hizo la app inmediatamente usable.

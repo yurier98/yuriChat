@@ -1,5 +1,16 @@
 import { defineCollection, defineContentConfig, z } from '@nuxt/content'
 import { defineOgImageSchema, defineRobotsSchema, defineSchemaOrgSchema, defineSitemapSchema } from '@nuxtjs/seo/content'
+import { LOCALES } from './types/locale'
+
+const localized = z.object({
+  en: z.string(),
+  es: z.string(),
+  pt: z.string(),
+})
+const localizedOrPlain = z.union([
+  z.string(),
+  localized,
+])
 
 export default defineContentConfig({
   collections: {
@@ -8,13 +19,13 @@ export default defineContentConfig({
       source: 'projects/**/*.md',
       schema: z.object({
         slug: z.string(),
-        locale: z.enum(['en', 'es']).optional(),
+        locale: z.enum(LOCALES),
         title: z.string(),
         description: z.string(),
         publishedAt: z.string(),
         readingTime: z.number().optional(),
         tags: z.array(z.string()),
-        cover: z.string(),
+        cover: z.string().optional(),
         favorite: z.boolean().optional(),
         robots: defineRobotsSchema(),
         sitemap: defineSitemapSchema(),
@@ -24,10 +35,10 @@ export default defineContentConfig({
     }),
     writings: defineCollection({
       type: 'page',
-      source: 'writings/*.md',
+      source: 'writings/**/*.md',
       schema: z.object({
         slug: z.string(),
-        locale: z.enum(['en', 'es']),
+        locale: z.enum(LOCALES),
         title: z.string(),
         description: z.string(),
         publishedAt: z.string(),
@@ -46,17 +57,11 @@ export default defineContentConfig({
       schema: z.object({
         body: z.array(z.object({
           id: z.string(),
-          name: z.object({
-            en: z.string(),
-            es: z.string(),
-          }),
+          name: localized,
           items: z.array(z.object({
             name: z.union([
               z.string(),
-              z.object({
-                en: z.string(),
-                es: z.string(),
-              }),
+              localized,
             ]),
             icon: z.string().optional(),
           })),
@@ -67,19 +72,13 @@ export default defineContentConfig({
       type: 'data',
       source: 'experiences/*.json',
       schema: z.object({
-        title: z.object({
-          en: z.string(),
-          es: z.string(),
-        }),
-        company: z.string(),
+        title: localized,
+        company: localizedOrPlain,
         companyUrl: z.string().url().optional(),
         startDate: z.string(),
         endDate: z.string().optional(),
-        location: z.string(),
-        highlights: z.array(z.object({
-          en: z.string(),
-          es: z.string(),
-        })),
+        location: localizedOrPlain,
+        highlights: z.array(localized),
         tags: z.array(z.string()).optional(),
       }),
     }),
@@ -88,20 +87,14 @@ export default defineContentConfig({
       source: 'education/*.json',
       schema: z.object({
         kind: z.enum(['degree', 'certification', 'course']),
-        title: z.object({
-          en: z.string(),
-          es: z.string(),
-        }),
+        title: localized,
         institution: z.string().optional(),
         institutionUrl: z.string().url().optional(),
-        location: z.string().optional(),
+        location: localizedOrPlain.optional(),
         startDate: z.string().optional(),
         endDate: z.string().optional(),
         credentialUrl: z.string().url().optional(),
-        description: z.object({
-          en: z.string(),
-          es: z.string(),
-        }).optional(),
+        description: localized.optional(),
         tags: z.array(z.string()).optional(),
       }),
     }),

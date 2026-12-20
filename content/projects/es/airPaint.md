@@ -19,13 +19,19 @@ tags:
 
 # AirPaint: Creando un lienzo digital con gestos para niños usando Visión por Computadora
 
+> **Problema:** que los niños pudieran dibujar sin tabletas, lápices ni hardware especializado.
+>
+> **Decisión:** usar una cámara web estándar y el modelo preentrenado MediaPipe Hands en lugar de entrenar uno propio.
+>
+> **Resultado:** un prototipo a 30 FPS que probaron 15 niños; el 90% pudo usarlo sin instrucciones previas. Construido en 2020, antes del auge de la IA generativa.
+
 ## Introducción
 
 Siempre me ha apasionado crear experiencias más naturales e intuitivas, donde la tecnología se desvanece para dar paso a interacciones casi mágicas. Esta inspiración nace directamente del cine: en los hologramas que Tony Stark manipula en *Iron Man*, las películas de ciencia ficción han sembrado en mí la curiosidad por hacer realidad esas visiones futuristas.
 
 Fue precisamente esta fascinación cinematográfica la que me llevó a explorar el campo de las Interfaces Humano-Computadora (HCI) y a desarrollar **AirPaint** en 2020. Imagine un niño que, como el personaje de *Big Hero 6* interactuando con sus micro-robots, puede pintar en el aire y ver sus creaciones cobrar vida digitalmente. Ese era el sueño: eliminar las barreras físicas como tabletas y lápices para crear una experiencia donde el único límite fuera la imaginación.
 
-AirPaint materializa esta visión, usando visión por computadora para convertir gestos naturales en trazos digitales, demostrando que la brecha entre la ciencia ficción y la realidad es más narrow de lo que pensamos.
+AirPaint materializa esta visión, usando visión por computadora para convertir gestos naturales en trazos digitales, demostrando que la brecha entre la ciencia ficción y la realidad es más estrecha de lo que pensamos.
 
 ## 🎯 El Desafío
 
@@ -33,7 +39,7 @@ Crear una interfaz de dibujo que:
 - No requiriera hardware especializado
 - Respondiera en tiempo real a los movimientos de la mano
 - Fuera lo suficientemente robusta para uso infantil
-- Resultara divertida y engaging para niños
+- Resultara divertida y atractiva para niños
 
 ## ⚒️ Tech Stack
 
@@ -99,7 +105,7 @@ AirPaint demostró que las interfaces basadas en gestos pueden ser:
 
 AirPaint validó que la visión por computadora puede democratizar el acceso a herramientas creativas. Los niños no solo adoptaron la tecnología rápidamente, sino que mostraron entusiasmo por una forma de expresión que sentía más "mágica" y natural.
 
-Este proyecto no solo me permitió convalidar Inteligencia Artificial, sino que cementó mi convicción de que la tecnología debe adaptarse al humano, no al revés. Las interfaces del futuro serán invisibles, intuitivas y, sobre todo, accesibles para todos.
+Este proyecto no solo me permitió convalidar la asignatura de Inteligencia Artificial, sino que cementó mi convicción de que la tecnología debe adaptarse al humano, no al revés. Las interfaces del futuro serán invisibles, intuitivas y, sobre todo, accesibles para todos.
 
 ---
 

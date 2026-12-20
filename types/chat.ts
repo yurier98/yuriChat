@@ -119,7 +119,7 @@ export const ChatMessages = [
   },
   {
     id: 'actions',
-    label: 'Components',
+    label: 'command.actions',
     items: [
       {
         label: 'command.location.label',
@@ -146,7 +146,7 @@ export const ChatMessages = [
   },
   {
     id: 'interface',
-    label: 'Interface', // TODO: use translation : command.interface
+    label: 'command.interface',
     items: [
       {
         label: 'command.theme.label',

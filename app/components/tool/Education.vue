@@ -2,6 +2,7 @@
 const { data: education } = await useAsyncData('education', async () => await queryCollection('education').all())
 
 const { t, locale } = useI18n({ useScope: 'global' })
+const localized = useLocalized()
 
 const kindIcons: Record<'degree' | 'certification' | 'course', string> = {
   degree: 'i-ph-graduation-cap-duotone',
@@ -23,12 +24,6 @@ const sortedEducation = computed(() => [
   }
   return new Date(b.endDate).getTime() - new Date(a.endDate).getTime()
 }))
-
-function getLanguageForText(text: { en: string, es: string }) {
-  return locale.value === 'en'
-    ? text.en
-    : text.es
-}
 
 function formatDate(date: string) {
   const [yearStr, monthStr, dayStr] = date.split('-')
@@ -90,7 +85,7 @@ function formatDateRange(entry: { startDate?: string, endDate?: string }) {
             <div class="flex-1 min-w-0">
               <div class="flex items-start justify-between gap-2">
                 <h3 class="min-w-0 text-base font-semibold text-gray-900 dark:text-white">
-                  {{ getLanguageForText(entry.title) }}
+                  {{ localized(entry.title) }}
                 </h3>
                 <UBadge color="primary" variant="subtle" class="shrink-0">
                   {{ t(`tool.education.${entry.kind}`) }}
@@ -115,7 +110,7 @@ function formatDateRange(entry: { startDate?: string, endDate?: string }) {
             <div v-if="entry.location" class="flex items-start gap-2">
               <UIcon name="i-ph-map-pin-duotone" class="text-primary mt-0.5" />
               <p class="text-sm text-gray-600 dark:text-gray-300">
-                {{ entry.location }}
+                {{ localized(entry.location) }}
               </p>
             </div>
 
@@ -127,7 +122,7 @@ function formatDateRange(entry: { startDate?: string, endDate?: string }) {
             </div>
 
             <p v-if="entry.description" class="text-sm text-justify text-gray-600 dark:text-gray-300">
-              {{ getLanguageForText(entry.description) }}
+              {{ localized(entry.description) }}
             </p>
 
             <div v-if="entry.tags && entry.tags.length" class="flex flex-wrap gap-1.5">

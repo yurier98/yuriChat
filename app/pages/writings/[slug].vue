@@ -2,17 +2,19 @@
 import { useDateFormat } from '#imports'
 
 const route = useRoute()
-const { data: writing } = await useAsyncData(`writings/${route.params.slug}`, () =>
-  queryCollection('writings').path(`/writings/${route.params.slug}`).first())
+const { t, locale } = useI18n({ useScope: 'global' })
+const localePath = useLocalePath()
+const slug = String(route.params.slug)
+const { data: versions } = await useAsyncData(`writings/${slug}`, () =>
+  queryCollection('writings').where('slug', '=', slug).all())
+const writing = computed(() => pickByLocale(versions.value ?? [], locale.value)[0])
 
 if (!writing.value) {
   throw createError({
     statusCode: 404,
-    statusMessage: `Writing "${route.params.slug}" not found`,
+    statusMessage: `Writing "${slug}" not found`,
   })
 }
-
-const { t, locale } = useI18n({ useScope: 'global' })
 
 // The title MUST be set explicitly: without it the head falls back to a
 // slug-derived title ("Rag Ai Agents"), not the article's real title.
@@ -30,7 +32,7 @@ useSeoMeta({
 <template>
   <UContainer v-if="writing" class="mt-16 mb-22">
     <NuxtLink
-      to="/writings"
+      :to="localePath('/writings')"
       class="mb-4 text-sm text-neutral-500 duration-300 flex items-center gap-1 hover:text-black dark:hover:text-white"
     >
       <UIcon name="ph:arrow-left-duotone" size="16" />
@@ -64,13 +66,13 @@ useSeoMeta({
         label="Project cover"
       />
     </div>
-    <PostAlert class="my-8 font-bold" :content-locale="writing.locale" />
     <USeparator
       class="my-4"
       icon="i-ph-pencil-line-duotone"
     />
     <ClientOnly>
       <ContentRenderer
+        :key="writing.id"
         :value="writing"
         class="!max-w-none prose dark:prose-invert"
       />

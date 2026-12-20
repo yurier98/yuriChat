@@ -1,17 +1,8 @@
 <script lang="ts" setup>
-interface Localized { en: string, es: string }
-
 const { data: skills } = await useAsyncData('skills', async () => await queryCollection('skills').first())
 
-const { t, locale } = useI18n({ useScope: 'global' })
-
-function resolve(value: string | Localized) {
-  if (typeof value === 'string')
-    return value
-  if (locale.value === 'es')
-    return value.es
-  return value.en
-}
+const { t } = useI18n({ useScope: 'global' })
+const resolve = useLocalized()
 </script>
 
 <template>

@@ -1,8 +1,8 @@
 <script lang="ts" setup>
 const { t, locale } = useI18n({ useScope: 'global' })
 useSeoMeta({
-  title: 'Projects — Yurier Herrera',
-  description: 'Selected software projects and case studies by Yurier Herrera.',
+  title: () => t('seo.projects'),
+  description: () => t('projects.description'),
 })
 
 const { data: projects } = await useAsyncData('all-projects', () => {
@@ -12,30 +12,8 @@ const { data: projects } = await useAsyncData('all-projects', () => {
     .all()
 })
 
-const activeLanguage = computed(() => locale.value === 'es'
-  ? 'es'
-  : 'en')
-const localizedProjects = computed(() => {
-  const bySlug = new Map<string, any[]>()
-
-  for (const project of projects.value || []) {
-    const entries = bySlug.get(project.slug) || []
-    entries.push(project)
-    bySlug.set(project.slug, entries)
-  }
-
-  return Array.from(bySlug.values()).map((entries) => {
-    return entries.find(project => project.locale === activeLanguage.value)
-      || entries.find(project => !project.locale)
-      || entries[0]
-  })
-})
-
-function projectRoute(project: any) {
-  return project.locale
-    ? `/projects/${project.slug}`
-    : project.path
-}
+const localizedProjects = computed(() => pickByLocale(projects.value ?? [], locale.value))
+const localePath = useLocalePath()
 </script>
 
 <template>
@@ -48,7 +26,7 @@ function projectRoute(project: any) {
       <NuxtLink
         v-for="(project, id) in localizedProjects"
         :key="id"
-        :to="projectRoute(project)"
+        :to="localePath(`/projects/${project.slug}`)"
         class="group block h-full rounded-[1.5rem] focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-500/25"
       >
         <li

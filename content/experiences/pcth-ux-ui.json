@@ -1,30 +1,42 @@
 {
   "title": {
     "en": "UX/UI Designer",
-    "es": "UX/UI Designer"
+    "es": "Diseñador UX/UI",
+    "pt": "Designer UX/UI"
   },
   "company": "Parque Científico Tecnológico de la Habana",
   "companyUrl": "https://www.3ce.cu",
   "startDate": "2023-12",
   "endDate": "2024-01",
-  "location": "La Habana, Cuba",
+  "location": {
+    "en": "Havana, Cuba",
+    "es": "La Habana, Cuba",
+    "pt": "Havana, Cuba"
+  },
   "highlights": [
     {
       "en": "I designed the user experience (UX) and interface (UI) for a national platform for managing Science, Technology and Innovation programs, prioritizing the creation of an intuitive, functional, user-centered product.",
-      "es": "Diseñé la experiencia de usuario (UX) e interfaz (UI) para una plataforma nacional de gestión de programas de Ciencia, Tecnología e Innovación, priorizando la creación de un producto intuitivo, funcional y centrado en el usuario."
+      "es": "Diseñé la experiencia de usuario (UX) e interfaz (UI) para una plataforma nacional de gestión de programas de Ciencia, Tecnología e Innovación, priorizando la creación de un producto intuitivo, funcional y centrado en el usuario.",
+      "pt": "Desenhei a experiência (UX) e a interface (UI) de uma plataforma nacional de gestão de programas de Ciência, Tecnologia e Inovação, priorizando um produto intuitivo, funcional e centrado no usuário."
     },
     {
       "en": "I collaborated closely with multidisciplinary teams (developers, analysts) to translate complex requirements into clear navigation flows and effective data visualization tools.",
-      "es": "Colaboré estrechamente con equipos multidisciplinarios (desarrolladores, analistas) para traducir requisitos complejos en flujos de navegación claros y herramientas efectivas de visualización de datos."
+      "es": "Colaboré estrechamente con equipos multidisciplinarios (desarrolladores, analistas) para traducir requisitos complejos en flujos de navegación claros y herramientas efectivas de visualización de datos.",
+      "pt": "Colaborei com equipes multidisciplinares (desenvolvedores, analistas) para transformar requisitos complexos em fluxos de navegação claros e visualizações de dados úteis."
     },
     {
       "en": "I applied Design Thinking methodologies and conducted usability testing to iterate on the design, ensuring the platform not only met the technical objectives but also offered an efficient and satisfying experience for professional managers.",
-      "es": "Apliqué metodologías de Design Thinking y realicé pruebas de usabilidad para iterar el diseño, garantizando que la plataforma no solo cumpliera con los objetivos técnicos, sino que también ofreciera una experiencia eficiente y satisfactoria para los gestores profesionales."
+      "es": "Apliqué metodologías de Design Thinking y realicé pruebas de usabilidad para iterar el diseño, garantizando que la plataforma no solo cumpliera con los objetivos técnicos, sino que también ofreciera una experiencia eficiente y satisfactoria para los gestores profesionales.",
+      "pt": "Apliquei Design Thinking e testes de usabilidade para iterar o design, atendendo aos objetivos técnicos e oferecendo uma experiência eficiente aos gestores."
     },
     {
       "en": "This role allowed me to develop deep empathy for the user and a practical understanding of how strategic design drives product adoption and effectiveness, fundamental skills for defining the product vision and prioritizing features.",
-      "es": "Este rol me permitió desarrollar una profunda empatía por el usuario y una comprensión práctica de cómo el diseño estratégico impulsa la adopción y eficacia de un producto, habilidades fundamentales para la definición de la visión de producto y la priorización de features."
+      "es": "Este rol me permitió desarrollar una profunda empatía por el usuario y una comprensión práctica de cómo el diseño estratégico impulsa la adopción y eficacia de un producto, habilidades fundamentales para la definición de la visión de producto y la priorización de features.",
+      "pt": "Esse papel me deu empatia profunda com o usuário e entendimento prático de como o design estratégico impulsiona a adoção de um produto: a base para definir visão de produto e priorizar funcionalidades."
     }
   ],
-  "tags": ["Design Thinking", "Usability Testing"]
+  "tags": [
+    "Design Thinking",
+    "Usability Testing"
+  ]
 }

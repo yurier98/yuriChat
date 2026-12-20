@@ -14,7 +14,13 @@ tags:
   - Computación Visual
 ---
 
-AR Viewer: Mi Primer Proyecto de Realidad Aumentada con Códigos ArUco
+# AR Viewer: Mi primer proyecto de Realidad Aumentada con códigos ArUco
+
+> **Problema:** integrar contenido digital en el mundo real sin equipos caros.
+>
+> **Decisión:** usar marcadores ArUco y Python, con una cámara como único sensor.
+>
+> **Resultado:** imágenes y videos anclados a cada código, siguiéndolo al mover la cámara. Un proyecto universitario anterior al auge de la IA generativa.
 
 Para mi curso de aprendizaje automático, quería crear algo que mezclara el mundo real con el digital. Se me ocurrió hacer una aplicación de realidad aumentada donde, al apuntar con la cámara a unos códigos especiales (llamados ArUco), aparecieran imágenes y videos superpuestos en la pantalla.
 

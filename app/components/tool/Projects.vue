@@ -4,30 +4,8 @@ const { locale, t } = useI18n({ useScope: 'global' })
 const { data: projects } = await useAsyncData('projects-index', async () => await queryCollection('projects').where('favorite', '=', true).select('title', 'description', 'id', 'publishedAt', 'tags', 'slug', 'locale').all())
 const date = (date: string) => useDateFormat(new Date(date), 'DD MMMM YYYY', { locales: locale.value ?? 'en' })
 
-const activeLanguage = computed(() => locale.value === 'es'
-  ? 'es'
-  : 'en')
-const localizedProjects = computed(() => {
-  const bySlug = new Map<string, any[]>()
-
-  for (const project of projects.value || []) {
-    const entries = bySlug.get(project.slug) || []
-    entries.push(project)
-    bySlug.set(project.slug, entries)
-  }
-
-  return Array.from(bySlug.values()).map((entries) => {
-    return entries.find(project => project.locale === activeLanguage.value)
-      || entries.find(project => !project.locale)
-      || entries[0]
-  })
-})
-
-function projectRoute(project: any) {
-  return project.locale
-    ? `/projects/${project.slug}`
-    : project.path
-}
+const localizedProjects = computed(() => pickByLocale(projects.value ?? [], locale.value))
+const localePath = useLocalePath()
 </script>
 
 <template>
@@ -41,7 +19,7 @@ function projectRoute(project: any) {
             variant="link"
             size="lg"
             trailing-icon="i-ph-code-duotone"
-            to="/projects"
+            :to="localePath('/projects')"
             class="cursor-pointer px-0 py-0.5"
           />
         </template>
@@ -52,7 +30,7 @@ function projectRoute(project: any) {
     </div>
     <div v-if="localizedProjects.length" class="m-1 my-4 flex flex-col gap-4">
       <div v-for="project in localizedProjects" :key="project.id">
-        <NuxtLink :to="projectRoute(project)">
+        <NuxtLink :to="localePath(`/projects/${project.slug}`)">
           <UCard variant="subtle" class="shadow-sm bg-white dark:bg-neutral-900 hover:bg-neutral-100 dark:hover:bg-black duration-300">
             <h1 class="text-xl font-medium">
               {{ project.title }}

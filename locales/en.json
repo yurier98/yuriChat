@@ -1,10 +1,10 @@
 {
   "main": {
-    "question": "Awesome! Tell me a bit more about you.",
-    "intro": "I'm Yurier Herrera, a software engineer and entrepreneur.{space} I design and build digital products with an obsession for user experience, and I apply artificial intelligence and automation to transform processes.{space} I taught Software Engineering and Project Management, and I'm open to collaborating with companies and entrepreneurs on new products and solutions.",
-    "visitor": "Hi Yurier, show me what you do.",
-    "ready": "Of course. Start with my projects or writings, or open the message dock to ask about anything else. {links}",
-    "about": "I'm Yurier Herrera, a software engineer and entrepreneur. I taught Software Engineering and Project Management at the Universidad de las Ciencias Informáticas, and today I design and build digital products with a strong obsession for user experience.{space} I combine technical excellence (Django, REST APIs, web and mobile) with project management (SCRUM, PMBOK), and I apply artificial intelligence and automation to transform processes in companies and organizations. I'm open to collaborating with companies and other entrepreneurs on new solutions and products.{space} Access other pages directly: {links}",
+    "question": "Great! Tell me a bit more about you.",
+    "intro": "I'm Yurier Herrera, a digital product architect.{space} I turn business problems into software with AI, and with the judgment to know what to build, how to architect it and when not to use AI.{space} I was building computer vision and augmented reality before the generative AI boom, and I've taught Software Engineering and Project Management. If your company wants real results from AI, let's talk.",
+    "visitor": "Hi Yurier, what can you do for my company?",
+    "ready": "Product vision, software architecture, AI and automation, and the leadership to get a team to deliver. Start with my projects and articles, or ask me anything from the message dock. {links}",
+    "about": "I'm Yurier Herrera, a digital product architect. I combine software architecture (Django, REST APIs, web and mobile), applied AI (RAG, multi-agent systems, computer vision), project management (Scrum, PMBOK) and leadership. I bring critical thinking, clear communication and self-management to every product.{space} Explore: {links}",
     "powered": "Powered by Nuxt"
   },
   "palette": {
@@ -36,7 +36,7 @@
   "command": {
     "actions": "Components",
     "about_person": "More about Yurier",
-    "interface": "Change the interface",
+    "interface": "Interface",
     "theme": {
       "label": "Change theme",
       "prompt": "How can I change the theme?"
@@ -99,7 +99,7 @@
       "thinking": "Thinking...",
       "fetching": "Fetching the data...",
       "generating": "Generating the component...",
-      "checking": "Checking of the Résumé...",
+      "checking": "Checking the résumé...",
       "done": "Done!"
     },
     "welcome": "Hello, world!",
@@ -110,7 +110,7 @@
       "change": "Change language",
       "response": {
         "control": "I added the language switch control above so you can switch directly.",
-        "choose": "Choose English or Spanish",
+        "choose": "Choose English, Spanish or Portuguese",
         "kbd": "Press {kbd} on your keyboard"
       }
     },
@@ -128,8 +128,8 @@
       "started": "Started {ago}, the {date} at {hour}",
       "secret": "Secret Project"
     },
-    "location": "I'm currently based in {location}. See below for more details.",
-    "contact": "There are different ways to contact me. Here is a list:",
+    "location": "I am currently based in {location}. See below for more details.",
+    "contact": "Want to talk about your product or team? Reach me here:",
     "duplicated": {
       "title": "⚠️ I have detected duplicated messages",
       "description": "I have therefore removed the older duplicated messages to lighten the application."
@@ -139,7 +139,7 @@
       "light": "Light",
       "dark": "Dark",
       "response": {
-        "control": "I added the theme toggle control above so you can switch directly.",
+        "control": "I added the theme toggle below so you can switch directly.",
         "choose": "Choose Light (sun icon) or Dark (moon icon)",
         "kbd": "Press {kbd} on your keyboard"
       }
@@ -170,22 +170,22 @@
       }
     },
     "projects": {
-      "main": "A selection of my software projects: web and mobile applications, tools, and artificial intelligence experiments.{space} Here I show the three projects I'm most proud of, but you can explore all my projects directly on the {projects} page.",
+      "main": "Products I've architected and built: a national science and innovation management platform, a collaborative knowledge platform validated with 60+ concurrent students, a VS Code extension with 4,400+ downloads and AI experiments.{space} These are the ones I'm proudest of; see them all on the {projects} page.",
       "link": "Projects"
     },
     "writings": {
-      "main": "I share my thoughts on software development, artificial intelligence, product and entrepreneurship, organised so you can follow the evolution of my ideas and projects.{space} Here you'll find the two most recent articles, but all my writings are on the {writings} page.",
+      "main": "I write about software architecture, AI and product.{space} Here are the two latest articles; all of them are on the {writings} page.",
       "link": "Articles"
     },
     "hobbies": "Outside of programming and my technical projects, I dedicate much of my free time to my passions: sports, music, traveling, and spending time with friends. Sports teach me discipline and perseverance, music fuels my creativity, and traveling opens me up to new cultures and ways of thinking, which also nurtures my intellectual curiosity.\nThese passions help me maintain balance and strengthen the qualities I bring to both my studies and my career: curiosity, commitment, autonomy, and a constant desire to improve. They make me someone who is motivated, adaptable, and always ready to take on new challenges.",
     "credits": {
-      "made": "This site was designed with {nuxt} and then deployed via {cloudflare}",
+      "made": "This site was built with {nuxt} and deployed on {host}",
       "heart": "Made with ❤️ and a lot of reflection.",
       "chat": "This conversational interface was built to make the portfolio easier to explore.",
       "copyrights": "© {year} Yurier Herrera - All rights reserved.",
       "thank": "Thank you for visiting my portfolio.",
       "message": "Do not hesitate to leave a message, a suggestion, a remark or just a nice word - everything is welcome!",
-      "tooltip": "My IA agent "
+      "tooltip": "My AI agent"
     },
     "resume": {
       "main": "Here is my résumé. You can download it as a PDF:",
@@ -197,7 +197,7 @@
     },
     "skills": "These are the technologies and tools I work with, along with the methodologies and skills I apply when leading projects: programming languages, web and mobile development, backend, DevOps, project management and soft skills.",
     "experiences": {
-      "main": "Throughout my journey I've contributed to many projects — from university teaching and project management to software development and self-taught work.\nEach stage has strengthened my technical and management skills across very different environments.\nThey also taught me to work effectively in a team, with strong autonomy and adaptability.",
+      "main": "Teaching, project management, architecture and product development: each stage added judgment, not just tools.",
       "today": "Today"
     },
     "education": {
@@ -206,13 +206,17 @@
       "certification": "Certification",
       "course": "Course",
       "credential": "View credential"
+    },
+    "map": {
+      "title": "On the map",
+      "osm": "Open in OpenStreetMap",
+      "google": "Open in Google Maps"
     }
   },
   "error": {
     "main": "I think you're lost, let's go back to the",
     "redirect": "homepage"
   },
-  "alert": "This content is only available in Spanish for now.",
   "post": {
     "footer": {
       "thanks": "Thanks for reading! My name is {name} and I love writing about artificial intelligence, software development and product. {jump} I've been coding and building products for years, and I learn something new every day. {jump} I share what I learn here because clear, hands-on resources matter. {jump} I hope you found this useful. If you did, {comment} — it really helps!",
@@ -225,13 +229,13 @@
     "top": "Go to top"
   },
   "writings": {
-    "description": "All my reflections on programming, artificial intelligence, product and entrepreneurship are put in chronological order.",
-    "title": "Writings on software development, artificial intelligence, product and entrepreneurship.",
-    "back": "Return to the writings"
+    "description": "Reflections on programming, AI, product and entrepreneurship, newest first.",
+    "title": "Writing on software architecture, AI and product",
+    "back": "Back to articles"
   },
   "projects": {
-    "description": "A collection of my projects using Python or web development technologies. These projects span various domains, including artificial intelligence and web applications, showcasing my skills in coding, problem-solving, and project development.",
-    "title": "All my projects I have worked on, both academic and personal",
+    "description": "Real products and experiments: from a national science management platform to computer vision, augmented reality and developer tools.",
+    "title": "Products and projects",
     "back": "Return to projects"
   },
   "share": {
@@ -242,5 +246,11 @@
     "telegram": "Share on Telegram",
     "copy": "Copy link",
     "copied": "Link copied!"
+  },
+  "seo": {
+    "title": "Yurier Herrera — Digital Product Architect | AI & Software",
+    "description": "Digital product architect with judgment: AI, software architecture and project management. Former software engineering professor. Available for your company.",
+    "projects": "Projects — Yurier Herrera",
+    "writings": "Articles — Yurier Herrera"
   }
 }

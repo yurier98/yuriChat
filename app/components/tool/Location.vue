@@ -1,45 +1,23 @@
 <script setup lang="ts">
 import type { LocationResponse } from '~~/types'
 
+const { t } = useI18n({ useScope: 'global' })
+
 const location = ref<LocationResponse | null>(null)
 const pending = ref(true)
 
 // Fallback data in case API fails
 const fallbackLocation: LocationResponse = {
-  name: 'Universidad de las Ciencias Informáticas',
-  shortName: 'UCI',
-  address: 'Av. Sete de Setembro, Centro, Curitiba - PR, Brasil',
-  coordinates: {
-    latitude: -25.4284,
-    longitude: -49.2733,
-  },
+  name: 'Curitiba',
+  coordinates: { latitude: -25.4284, longitude: -49.2733 },
   city: 'Curitiba',
-  country: 'Brasil',
   countryCode: 'BR',
   flag: '🇧🇷',
-  description: 'Universidad especializada en Ciencias de la Computación e Informática',
-  website: 'https://www.uci.cu',
-  founded: 2002,
-  type: 'Universidad Pública',
-  specialties: [
-    'Ciencias de la Computación',
-    'Ingeniería Informática',
-    'Ciberseguridad',
-    'Inteligencia Artificial',
-    'Desarrollo de Software',
-  ],
-  timezone: 'America/Sao_Paulo',
-  currentTime: new Date().toLocaleString('pt-BR', {
-    timeZone: 'America/Sao_Paulo',
-    year: 'numeric',
-    month: 'long',
-    day: 'numeric',
-    hour: '2-digit',
-    minute: '2-digit',
-  }),
 }
 
 const locationData = computed(() => location.value ?? fallbackLocation)
+const { locale } = useI18n({ useScope: 'global' })
+const countryName = computed(() => new Intl.DisplayNames([locale.value], { type: 'region' }).of(locationData.value.countryCode))
 
 try {
   location.value = await $fetch<LocationResponse>('/api/location')
@@ -57,17 +35,17 @@ finally {
     <div class="prose dark:prose-invert mb-4">
       <i18n-t keypath="tool.location" tag="p" scope="global">
         <template #location>
-          <strong>{{ locationData.city }}, {{ locationData.country }} {{ locationData.flag }}</strong>
+          <strong>{{ locationData.city }}, {{ countryName }} {{ locationData.flag }}</strong>
         </template>
       </i18n-t>
     </div>
 
-    <!-- Mapa de la UCI -->
+    <!-- Map -->
     <div v-if="!pending" class="mt-4">
       <div class="prose dark:prose-invert mb-3">
         <h4 class="text-lg font-semibold text-gray-900 dark:text-white flex items-center gap-2">
           <UIcon name="i-ph-map-duotone" class="text-primary" />
-          Ubicación en el mapa
+          {{ t('tool.map.title') }}
         </h4>
       </div>
       <ToolMapViewer :location="locationData" />

@@ -3,21 +3,11 @@ import { useDateFormat } from '#imports'
 
 const route = useRoute()
 const { t, locale } = useI18n({ useScope: 'global' })
-const { data: projectVersions } = await useAsyncData(`projects/${route.params.slug}`, async () => {
-  const projects = await queryCollection('projects').all()
-  const routePath = `/projects/${String(route.params.slug)}`
-
-  return projects.filter(project => project.slug === String(route.params.slug) || project.path === routePath)
-})
-
-const activeLanguage = computed(() => locale.value === 'es'
-  ? 'es'
-  : 'en')
-const project = computed(() => {
-  return projectVersions.value?.find(project => project.locale === activeLanguage.value)
-    || projectVersions.value?.find(project => !project.locale)
-    || projectVersions.value?.[0]
-})
+const localePath = useLocalePath()
+const slug = String(route.params.slug)
+const { data: versions } = await useAsyncData(`projects/${slug}`, () =>
+  queryCollection('projects').where('slug', '=', slug).all())
+const project = computed(() => pickByLocale(versions.value ?? [], locale.value)[0])
 
 if (!project.value) {
   throw createError({
@@ -25,8 +15,6 @@ if (!project.value) {
     statusMessage: `Project "${route.params.slug}" not found`,
   })
 }
-
-useSeoMeta(() => project.value?.seo || {})
 
 useSeoMeta({
   title: () => `${project.value?.title} — Yurier Herrera`,
@@ -38,7 +26,7 @@ useSeoMeta({
 <template>
   <UContainer v-if="project" class="mt-16 mb-22">
     <NuxtLink
-      to="/projects"
+      :to="localePath('/projects')"
       class="mb-4 text-sm text-neutral-500 duration-300 flex items-center gap-1 hover:text-black dark:hover:text-white"
     >
       <UIcon name="ph:arrow-left-duotone" size="16" />
@@ -73,13 +61,13 @@ useSeoMeta({
         class="w-full rounded-md my-8"
       />
     </div>
-    <PostAlert class="mb-8 font-bold" :content-locale="project.locale ?? 'es'" />
     <USeparator
       class="my-4"
       icon="i-ph-pencil-line-duotone"
     />
     <ClientOnly>
       <ContentRenderer
+        :key="project.id"
         :value="project"
         class="!max-w-none prose dark:prose-invert"
       />

@@ -1,5 +1,6 @@
 <script setup lang="ts">
 const { t } = useI18n({ useScope: 'global' })
+const localePath = useLocalePath()
 </script>
 
 <template>
@@ -11,7 +12,7 @@ const { t } = useI18n({ useScope: 'global' })
       <p class="text-center flex gap-0.5">
         {{ t('error.main') }}
       </p>
-      <NuxtLink href="/" class="sofia flex items-center group">
+      <NuxtLink :to="localePath('/')" class="sofia flex items-center group">
         <span class="duration-300 underline-offset-2 font-semibold text-md text-black dark:text-white underline decoration-gray-300 dark:decoration-neutral-700 group-hover:decoration-black dark:group-hover:decoration-white">
           {{ t('error.redirect') }}
         </span>

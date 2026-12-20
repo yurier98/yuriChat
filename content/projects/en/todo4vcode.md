@@ -29,7 +29,7 @@ I launched the extension on December 31, New Year's Eve, as a first version focu
 
 The project is published on [Open VSX](https://open-vsx.org/extension/YurierHerrera/todo4vcode), on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=YurierHerrera.todo4vcode), and its source code is available on [GitHub](https://github.com/yurier98/ToDo4VCode).
 
-On Open VSX, it passed 1,000 downloads, an important signal because that registry is the natural channel for many VS Code-compatible editors that do not depend directly on Microsoft's marketplace. The extension also maintains a public 5-star rating, with comments highlighting its usefulness and simplicity.
+It has more than 4,400 total downloads: 3,800+ on Open VSX and 600+ on the Visual Studio Marketplace (400+ installs). The current version is 1.4.2. The weight of Open VSX is an important signal because that registry is the natural channel for many VS Code-compatible editors that do not depend directly on Microsoft's marketplace. The extension also maintains a public 5.0-star rating, with comments highlighting its usefulness and simplicity.
 
 That growth validates the original hypothesis: developers do not need another isolated board; they need a more direct way to turn pending work into visible actions inside the editor.
 

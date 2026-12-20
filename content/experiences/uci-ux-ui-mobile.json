@@ -1,25 +1,33 @@
 {
   "title": {
     "en": "UX/UI Designer & Mobile Design Lead",
-    "es": "UX/UI Designer & Líder de Diseño Móvil"
+    "es": "UX/UI Designer & Líder de Diseño Móvil",
+    "pt": "Designer UX/UI e Líder de Design Mobile"
   },
   "company": "Universidad de las Ciencias Informáticas",
   "companyUrl": "https://www.uci.cu",
   "startDate": "2021-12",
   "endDate": "2022-08",
-  "location": "La Habana, Cuba",
+  "location": {
+    "en": "Havana, Cuba",
+    "es": "La Habana, Cuba",
+    "pt": "Havana, Cuba"
+  },
   "highlights": [
     {
       "en": "I led the design processes and coordinated the mobile development team, overseeing conceptualization, application architecture and user interface design under best practices.",
-      "es": "Lideré los procesos de diseño y la coordinación del equipo de desarrollo móvil, supervisando la conceptualización, arquitectura de aplicación y diseño de interfaz de usuario bajo las mejores prácticas."
+      "es": "Lideré los procesos de diseño y la coordinación del equipo de desarrollo móvil, supervisando la conceptualización, arquitectura de aplicación y diseño de interfaz de usuario bajo las mejores prácticas.",
+      "pt": "Liderei o processo de design e coordenei a equipe de desenvolvimento mobile: concepção, arquitetura do aplicativo e design de interface."
     },
     {
       "en": "I ensured coherence in the design and functionality of the applications through constant process review, ensuring high standards of quality, usability and user experience.",
-      "es": "Garanticé la coherencia en diseño y funcionalidad de las aplicaciones mediante una revisión constante de los procesos, asegurando altos estándares de calidad, usabilidad y experiencia de usuario."
+      "es": "Garanticé la coherencia en diseño y funcionalidad de las aplicaciones mediante una revisión constante de los procesos, asegurando altos estándares de calidad, usabilidad y experiencia de usuario.",
+      "pt": "Garanti a coerência de design e funcionalidade com revisão constante, mantendo alto padrão de qualidade, usabilidade e experiência."
     },
     {
       "en": "I established and maintained alignment between design execution and the organization's strategic objectives, contributing directly to meeting the project goals.",
-      "es": "Establecí y mantuve la alineación entre la ejecución del diseño y los objetivos estratégicos de la organización, contribuyendo directamente al cumplimiento de las metas del proyecto."
+      "es": "Establecí y mantuve la alineación entre la ejecución del diseño y los objetivos estratégicos de la organización, contribuyendo directamente al cumplimiento de las metas del proyecto.",
+      "pt": "Mantive o design alinhado aos objetivos estratégicos da organização, contribuindo diretamente para as metas do projeto."
     }
   ]
 }

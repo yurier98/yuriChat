@@ -1,16 +1,16 @@
 <script lang="ts" setup>
 import { ChatSender, ChatState, ChatType } from '~~/types'
 
+const { t, locale } = useI18n({ useScope: 'global' })
 useSeoMeta({
-  title: 'Yurier Herrera — Software Engineer & Entrepreneur',
-  description: 'Software engineer and entrepreneur. UX-obsessed digital products, AI and automation for business processes. Open to collaborating.',
+  title: () => t('seo.title'),
+  description: () => t('seo.description'),
 })
 
 const { messages } = useChatStore()
 const parents = useTemplateRef('parents')
 const { height } = useElementBounding(parents)
 
-const { locale } = useI18n({ useScope: 'global' })
 const lastLang = ref(locale.value)
 watch(
   height,

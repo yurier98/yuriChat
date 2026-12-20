@@ -6,11 +6,11 @@ interface Props {
 }
 
 const props = defineProps<Props>()
+const { t, locale } = useI18n({ useScope: 'global' })
 
-// OpenStreetMap URL con la ubicación de la UCI
+// OpenStreetMap URL
 const mapUrl = computed(() => {
   const { latitude, longitude } = props.location.coordinates
-  // Ajustar el bbox para un mejor zoom en la UCI
   const bbox = `${longitude - 0.005},${latitude - 0.005},${longitude + 0.005},${latitude + 0.005}`
   return `https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${latitude},${longitude}`
 })
@@ -33,7 +33,9 @@ const latitudeHemisphere = computed(() => props.location.coordinates.latitude >=
   : 'S')
 const longitudeHemisphere = computed(() => props.location.coordinates.longitude >= 0
   ? 'E'
-  : 'O')
+  : (locale.value === 'en'
+      ? 'W'
+      : 'O'))
 </script>
 
 <template>
@@ -45,14 +47,14 @@ const longitudeHemisphere = computed(() => props.location.coordinates.longitude 
         class="w-full h-full border-0"
         loading="lazy"
         referrerpolicy="no-referrer-when-downgrade"
-        title="Ubicación de la Universidad de las Ciencias Informáticas"
+        :title="t('tool.map.title')"
       />
       <!-- Overlay con información -->
       <div class="absolute top-2 right-2 bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm rounded-lg px-3 py-2 shadow-sm">
         <div class="flex items-center gap-2">
           <UIcon name="i-ph-map-pin-duotone" class="text-primary text-sm" />
           <span class="text-xs font-medium text-gray-700 dark:text-gray-300">
-            {{ location.shortName }}
+            {{ location.name }}
           </span>
         </div>
       </div>
@@ -67,7 +69,7 @@ const longitudeHemisphere = computed(() => props.location.coordinates.longitude 
         class="inline-flex items-center gap-2 px-3 py-2 text-xs bg-primary/10 hover:bg-primary/20 text-primary rounded-lg transition-colors"
       >
         <UIcon name="i-ph-map-duotone" class="text-sm" />
-        Ver en OpenStreetMap
+        {{ t('tool.map.osm') }}
         <UIcon name="i-ph-arrow-square-out-duotone" class="text-xs" />
       </a>
 
@@ -78,7 +80,7 @@ const longitudeHemisphere = computed(() => props.location.coordinates.longitude 
         class="inline-flex items-center gap-2 px-3 py-2 text-xs bg-green-100 hover:bg-green-200 dark:bg-green-900 dark:hover:bg-green-800 text-green-800 dark:text-green-200 rounded-lg transition-colors"
       >
         <UIcon name="i-ph-google-logo-duotone" class="text-sm" />
-        Ver en Google Maps
+        {{ t('tool.map.google') }}
         <UIcon name="i-ph-arrow-square-out-duotone" class="text-xs" />
       </a>
     </div>

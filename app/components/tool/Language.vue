@@ -1,7 +1,5 @@
 <script lang="ts" setup>
-import { en, es } from '@nuxt/ui/locale'
-
-const { locale, t } = useI18n({ useScope: 'global' })
+const { locale, locales, t } = useI18n({ useScope: 'global' })
 const { changeLocale } = useLanguage()
 </script>
 
@@ -23,7 +21,13 @@ const { changeLocale } = useLanguage()
         <p class="block">
           {{ t('tool.language.change') }}
         </p>
-        <ULocaleSelect v-model="locale" :locales="[en, es]" @update:model-value="changeLocale" />
+        <USelect
+          :model-value="locale"
+          :items="locales.map(item => ({ label: item.name, value: item.code, icon: item.icon as string }))"
+          :aria-label="t('tool.language.change')"
+          class="min-w-36"
+          @update:model-value="changeLocale"
+        />
       </UCard>
     </ClientOnly>
   </section>

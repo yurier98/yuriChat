@@ -1,10 +1,10 @@
 {
   "main": {
     "question": "¡Genial! Háblame un poco más sobre ti.",
-    "intro": "Soy Yurier Herrera, ingeniero de software y emprendedor.{space} Diseño y construyo productos digitales con obsesión por la experiencia de usuario, y aplico inteligencia artificial y automatización para transformar procesos.{space} Fui profesor de Ingeniería de Software y de Gestión de Proyectos, y estoy abierto a colaborar con empresas y emprendedores en productos y soluciones nuevas.",
-    "visitor": "Hola Yurier, muéstrame lo que haces.",
-    "ready": "Claro. Puedes empezar por mis proyectos o artículos, o abrir el dock de mensajes para preguntarme cualquier otra cosa. {links}",
-    "about": "Soy Yurier Herrera, ingeniero de software y emprendedor. Fui profesor de Ingeniería de Software y de Gestión de Proyectos en la Universidad de las Ciencias Informáticas, y hoy me dedico a concebir y construir productos digitales con una obsesión por la experiencia de usuario.{space} Combino la excelencia técnica en el desarrollo (Django, APIs REST, web y móvil) con la gestión de proyectos (SCRUM, PMBOK), y aplico inteligencia artificial y automatización para transformar procesos en empresas y organizaciones. Estoy abierto a colaborar con empresas y con otros emprendedores en la creación de soluciones y productos novedosos.{space} Accede directamente a otras páginas: {links}",
+    "intro": "Soy Yurier Herrera, arquitecto de productos digitales.{space} Convierto problemas de negocio en software con inteligencia artificial, y con criterio para decidir qué construir, cómo diseñar su arquitectura y cuándo no usar IA.{space} Ya creaba visión por computadora y realidad aumentada antes del auge de la IA generativa, y he sido profesor de Ingeniería de Software y Gestión de Proyectos. Si tu empresa quiere resultados reales con IA, hablemos.",
+    "visitor": "Hola Yurier, ¿qué puedes aportar a mi empresa?",
+    "ready": "Visión de producto, arquitectura de software, IA y automatización, y el liderazgo para que un equipo entregue. Empieza por mis proyectos y artículos, o pregúntame lo que quieras desde el dock de mensajes. {links}",
+    "about": "Soy Yurier Herrera, arquitecto de productos digitales. Combino arquitectura de software (Django, APIs REST, web y móvil), IA aplicada (RAG, sistemas multiagente, visión por computadora), gestión de proyectos (Scrum, PMBOK) y liderazgo. Aporto pensamiento crítico, comunicación clara y autogestión a cada producto.{space} Explora: {links}",
     "powered": "Impulsado por Nuxt"
   },
   "palette": {
@@ -36,7 +36,7 @@
   "command": {
     "actions": "Componentes",
     "about_person": "Más sobre Yurier Herrera",
-    "interface": "Cambiar la interfaz",
+    "interface": "Interfaz",
     "theme": {
       "label": "Cambiar tema",
       "prompt": "¿Cómo puedo cambiar el tema?"
@@ -57,17 +57,16 @@
       "label": "Actividad",
       "prompt": "¿Qué estás haciendo actualmente?"
     },
-    "about": {},
     "projects": {
       "label": "Proyectos",
       "prompt": "Háblame de tus proyectos."
     },
     "writings": {
-      "label": "Escritos",
+      "label": "Artículos",
       "prompt": "¿Cuáles son tus últimos artículos?"
     },
     "experiences": {
-      "label": "Experiencias",
+      "label": "Experiencia",
       "prompt": "¿Qué experiencias tienes en tu carrera?"
     },
     "education": {
@@ -101,9 +100,9 @@
       "fetching": "Obteniendo los datos...",
       "generating": "Generando el componente...",
       "done": "¡Hecho!",
-      "checking": "Comprobación del currículum ..."
+      "checking": "Revisando el currículum..."
     },
-    "welcome": "Hola mundo!",
+    "welcome": "¡Hola, mundo!",
     "ask": "Pregúntame cualquier cosa sobre Yurier Herrera"
   },
   "tool": {
@@ -111,7 +110,7 @@
       "change": "Cambiar idioma",
       "response": {
         "control": "He añadido el control de cambio de idioma arriba para que puedas cambiar directamente.",
-        "choose": "Elige Inglés o Español",
+        "choose": "Elige inglés, español o portugués",
         "kbd": "Presiona {kbd} en tu teclado"
       }
     },
@@ -126,11 +125,11 @@
         "offline": "Estoy desconectado 🫥",
         "idling": "Estoy durmiendo 😴"
       },
-      "started": "Comenzó {ago}, el {date} en {hour}",
+      "started": "Comenzó {ago}, el {date} a las {hour}",
       "secret": "Proyecto Secreto"
     },
     "location": "Actualmente vivo en {location}. Consulta más detalles a continuación.",
-    "contact": "Existen diferentes formas de contactarme. Aquí hay una lista:",
+    "contact": "¿Quieres hablar de tu producto o tu equipo? Escríbeme por aquí:",
     "duplicated": {
       "title": "⚠️ He detectado mensajes duplicados",
       "description": "Por lo tanto, eliminé los mensajes duplicados más antiguos para aligerar la aplicación."
@@ -140,7 +139,7 @@
       "light": "Claro",
       "dark": "Oscuro",
       "response": {
-        "control": "He añadido el control de alternancia de tema arriba para que puedas cambiar directamente.",
+        "control": "He añadido abajo el control de tema para que puedas cambiar directamente.",
         "choose": "Elige Claro (icono de sol) u Oscuro (icono de luna)",
         "kbd": "Presiona {kbd} en tu teclado"
       }
@@ -171,13 +170,13 @@
       }
     },
     "credits": {
-      "made": "Este sitio fue diseñado con {nuxt} y luego se implementó a través de {cloudflare}",
+      "made": "Este sitio fue construido con {nuxt} y desplegado en {host}",
       "heart": "Hecho con ❤️ y mucha reflexión.",
       "chat": "Esta interfaz conversacional fue creada para que el portafolio sea más fácil de explorar.",
       "copyrights": "© {year} Yurier Herrera - Todos los derechos reservados.",
-      "thank": "Gracias por visitar mi cartera.",
+      "thank": "Gracias por visitar mi portafolio.",
       "message": "No dude en dejar un mensaje, una sugerencia, un comentario o simplemente una buena palabra: ¡todo es bienvenido!",
-      "tooltip": "Mi agente ia"
+      "tooltip": "Mi agente de IA"
     },
     "resume": {
       "main": "Aquí tienes mi currículum. Puedes descargarlo en PDF:",
@@ -188,15 +187,15 @@
       }
     },
     "projects": {
-      "main": "Una selección de mis proyectos de desarrollo de software: aplicaciones web, móviles, herramientas y experimentos con inteligencia artificial.{space} Aquí presento los tres proyectos de los que estoy más orgulloso, pero puedes descubrir todos mis proyectos directamente en la página de {projects}.",
+      "main": "Productos que he diseñado y construido: una plataforma nacional de gestión de ciencia e innovación, una plataforma de conocimiento colaborativo validada con más de 60 estudiantes simultáneos, una extensión de VS Code con más de 4.400 descargas y experimentos con IA.{space} Estos son los que más me enorgullecen; puedes verlos todos en la página de {projects}.",
       "link": "Proyectos"
     },
     "writings": {
-      "main": "Comparto mis reflexiones sobre desarrollo de software, inteligencia artificial, producto y emprendimiento, organizándolas para seguir la evolución de mis ideas y proyectos.{space} Aquí encontrarás los dos artículos más recientes, pero todos mis escritos están accesibles en la página de {writings}.",
+      "main": "Escribo sobre arquitectura de software, IA y producto.{space} Aquí están los dos artículos más recientes; todos están en la página de {writings}.",
       "link": "Artículos"
     },
     "experiences": {
-      "main": "A lo largo de mi recorrido he participado en distintos proyectos: desde la docencia universitaria y la gestión de proyectos hasta el desarrollo de software y el trabajo autodidacta.\nCada una de esas etapas ha reforzado mis habilidades técnicas y de gestión en contextos muy variados.\nTambién me han enseñado a trabajar en equipo con eficacia, con gran autonomía y capacidad de adaptación.",
+      "main": "Docencia, gestión de proyectos, arquitectura y desarrollo de producto: cada etapa sumó criterio, no solo herramientas.",
       "today": "Hoy"
     },
     "education": {
@@ -207,7 +206,12 @@
       "credential": "Ver credencial"
     },
     "hobbies": "Además de la programación y mis proyectos técnicos, dedico una gran parte de mi tiempo libre a mis pasiones: deporte, música, viajes y momentos compartidos con amigos. El deporte me trae rigor y perseverancia, la música estimula mi creatividad y el viaje me abre a otras culturas, a otras formas de pensar, lo que también nutre mi curiosidad intelectual. Estas pasiones me ayudan a mantener un buen equilibrio y fortalecer las cualidades que movilizo en mis estudios y en mi carrera: curiosidad, compromiso, autonomía y voluntad constante para progresar. Me hacen alguien motivado, adaptable y siempre listo para asumir nuevos desafíos.",
-    "skills": "Estas son las tecnologías y herramientas con las que trabajo, junto con las metodologías y habilidades que aplico al liderar proyectos: lenguajes de programación, desarrollo web y móvil, backend, DevOps, gestión de proyectos y habilidades blandas."
+    "skills": "Estas son las tecnologías y herramientas con las que trabajo, junto con las metodologías y habilidades que aplico al liderar proyectos: lenguajes de programación, desarrollo web y móvil, backend, DevOps, gestión de proyectos y habilidades blandas.",
+    "map": {
+      "title": "Ubicación en el mapa",
+      "osm": "Ver en OpenStreetMap",
+      "google": "Ver en Google Maps"
+    }
   },
   "error": {
     "main": "Creo que estás perdido, volvamos a la",
@@ -224,15 +228,14 @@
     },
     "top": "Ir arriba"
   },
-  "alert": "Este contenido está escrito en inglés.",
   "writings": {
-    "description": "Todas mis reflexiones sobre programación, inteligencia artificial, producto y emprendimiento están organizadas en orden cronológico.",
-    "title": "Escritos sobre desarrollo de software, inteligencia artificial, producto y emprendimiento.",
-    "back": "Volver a los escritos"
+    "description": "Reflexiones sobre programación, IA, producto y emprendimiento, de la más reciente a la más antigua.",
+    "title": "Artículos sobre arquitectura de software, IA y producto",
+    "back": "Volver a los artículos"
   },
   "projects": {
-    "description": "Una colección de mis proyectos utilizando Python o tecnologías de desarrollo web. Estos proyectos abarcan varios dominios, incluyendo Inteligencia Artificial y aplicaciones web, mostrando mis habilidades en codificación, resolución de problemas y desarrollo de proyectos.",
-    "title": "Todos mis proyectos en los que he trabajado, tanto académicos como personales",
+    "description": "Productos reales y experimentos: desde una plataforma nacional de gestión científica hasta visión por computadora, realidad aumentada y herramientas para desarrolladores.",
+    "title": "Productos y proyectos",
     "back": "Volver a proyectos"
   },
   "share": {
@@ -243,5 +246,11 @@
     "telegram": "Compartir por Telegram",
     "copy": "Copiar enlace",
     "copied": "¡Enlace copiado!"
+  },
+  "seo": {
+    "title": "Yurier Herrera — Arquitecto de Productos Digitales con IA",
+    "description": "Arquitecto de productos digitales con IA y criterio: arquitectura de software, gestión de proyectos y liderazgo. Exprofesor universitario. Hablemos.",
+    "projects": "Proyectos — Yurier Herrera",
+    "writings": "Artículos — Yurier Herrera"
   }
 }

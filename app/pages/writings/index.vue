@@ -1,8 +1,8 @@
 <script lang="ts" setup>
 const { t, locale } = useI18n({ useScope: 'global' })
 useSeoMeta({
-  title: 'Writings — Yurier Herrera',
-  description: 'Essays and technical writings by Yurier Herrera on software engineering, AI, and digital products.',
+  title: () => t('seo.writings'),
+  description: () => t('writings.description'),
 })
 
 const { data: writings } = await useAsyncData('all-writings', () => {
@@ -13,7 +13,7 @@ const { data: writings } = await useAsyncData('all-writings', () => {
 
 const groupedWritings = computed(() => {
   const grouped: Record<string, any[]> = {}
-  writings.value!.forEach((writing: any) => {
+  pickByLocale(writings.value ?? [], locale.value).forEach((writing: any) => {
     const year = new Date(writing.publishedAt).getFullYear().toString()
     if (!grouped[year]) {
       grouped[year] = []
@@ -22,6 +22,7 @@ const groupedWritings = computed(() => {
   })
   return Object.entries(grouped).reverse()
 })
+const localePath = useLocalePath()
 </script>
 
 <template>
@@ -39,7 +40,7 @@ const groupedWritings = computed(() => {
           <NuxtLink
             v-for="(writing, id) in year[1]"
             :key="id"
-            :to="writing.path"
+            :to="localePath(`/writings/${writing.slug}`)"
           >
             <li
               class="h-full group hover:bg-neutral-200/50 duration-300 p-1 lg:p-2 rounded-lg dark:hover:bg-neutral-800/50 transition-colors"
