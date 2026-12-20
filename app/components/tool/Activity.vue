@@ -12,7 +12,9 @@ const codingActivity = computed(() => {
     .filter(activity => IDEs.some(ide => ide.name === activity.name))
     .map(activity => ({
       ...activity,
-      name: activity.assets?.small_text === 'Cursor' ? 'Cursor' : activity.name,
+      name: activity.assets?.small_text === 'Cursor'
+        ? 'Cursor'
+        : activity.name,
     }))
 
   return activities.length > 1

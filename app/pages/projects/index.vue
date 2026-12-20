@@ -12,7 +12,9 @@ const { data: projects } = await useAsyncData('all-projects', () => {
     .all()
 })
 
-const activeLanguage = computed(() => locale.value === 'es' ? 'es' : 'en')
+const activeLanguage = computed(() => locale.value === 'es'
+  ? 'es'
+  : 'en')
 const localizedProjects = computed(() => {
   const bySlug = new Map<string, any[]>()
 
@@ -30,7 +32,9 @@ const localizedProjects = computed(() => {
 })
 
 function projectRoute(project: any) {
-  return project.locale ? `/projects/${project.slug}` : project.path
+  return project.locale
+    ? `/projects/${project.slug}`
+    : project.path
 }
 </script>
 

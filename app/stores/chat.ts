@@ -61,5 +61,14 @@ export const useChatStore = defineStore('chat', () => {
       message.state = loadingState
     }
   }
-  return { messages, addMessage, clearMessages, canSend, setLoadingState, checkForDuplicateMessages, deleteMessage, cleanDuplicatedMessages }
+  return {
+    messages,
+    addMessage,
+    clearMessages,
+    canSend,
+    setLoadingState,
+    checkForDuplicateMessages,
+    deleteMessage,
+    cleanDuplicatedMessages,
+  }
 })

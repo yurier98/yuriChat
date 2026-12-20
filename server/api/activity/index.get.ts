@@ -6,6 +6,8 @@ export default defineEventHandler(async (event) => {
   }
   catch (error) {
     console.error('[activity] Failed to fetch Lanyard presence:', error)
-    return { data: { activities: [] } }
+    return {
+      data: { activities: [] },
+    }
   }
 })

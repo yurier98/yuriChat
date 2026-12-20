@@ -10,7 +10,9 @@ const { data: projectVersions } = await useAsyncData(`projects/${route.params.sl
   return projects.filter(project => project.slug === String(route.params.slug) || project.path === routePath)
 })
 
-const activeLanguage = computed(() => locale.value === 'es' ? 'es' : 'en')
+const activeLanguage = computed(() => locale.value === 'es'
+  ? 'es'
+  : 'en')
 const project = computed(() => {
   return projectVersions.value?.find(project => project.locale === activeLanguage.value)
     || projectVersions.value?.find(project => !project.locale)

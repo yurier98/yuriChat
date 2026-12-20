@@ -51,10 +51,13 @@ export default defineContentConfig({
             es: z.string(),
           }),
           items: z.array(z.object({
-            name: z.union([z.string(), z.object({
-              en: z.string(),
-              es: z.string(),
-            })]),
+            name: z.union([
+              z.string(),
+              z.object({
+                en: z.string(),
+                es: z.string(),
+              }),
+            ]),
             icon: z.string().optional(),
           })),
         })),
@@ -73,7 +76,10 @@ export default defineContentConfig({
         startDate: z.string(),
         endDate: z.string().optional(),
         location: z.string(),
-        highlights: z.array(z.object({ en: z.string(), es: z.string() })),
+        highlights: z.array(z.object({
+          en: z.string(),
+          es: z.string(),
+        })),
         tags: z.array(z.string()).optional(),
       }),
     }),

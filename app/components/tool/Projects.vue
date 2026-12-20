@@ -4,7 +4,9 @@ const { locale, t } = useI18n({ useScope: 'global' })
 const { data: projects } = await useAsyncData('projects-index', async () => await queryCollection('projects').where('favorite', '=', true).select('title', 'description', 'id', 'publishedAt', 'tags', 'slug', 'locale').all())
 const date = (date: string) => useDateFormat(new Date(date), 'DD MMMM YYYY', { locales: locale.value ?? 'en' })
 
-const activeLanguage = computed(() => locale.value === 'es' ? 'es' : 'en')
+const activeLanguage = computed(() => locale.value === 'es'
+  ? 'es'
+  : 'en')
 const localizedProjects = computed(() => {
   const bySlug = new Map<string, any[]>()
 
@@ -22,7 +24,9 @@ const localizedProjects = computed(() => {
 })
 
 function projectRoute(project: any) {
-  return project.locale ? `/projects/${project.slug}` : project.path
+  return project.locale
+    ? `/projects/${project.slug}`
+    : project.path
 }
 </script>
 

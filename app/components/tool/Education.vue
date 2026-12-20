@@ -9,7 +9,9 @@ const kindIcons: Record<'degree' | 'certification' | 'course', string> = {
   course: 'i-ph-book-open-duotone',
 }
 
-const sortedEducation = computed(() => [...(education.value ?? [])].sort((a, b) => {
+const sortedEducation = computed(() => [
+  ...(education.value ?? []),
+].sort((a, b) => {
   if (!a.endDate && !b.endDate) {
     return 0
   }
@@ -23,14 +25,20 @@ const sortedEducation = computed(() => [...(education.value ?? [])].sort((a, b) 
 }))
 
 function getLanguageForText(text: { en: string, es: string }) {
-  return locale.value === 'en' ? text.en : text.es
+  return locale.value === 'en'
+    ? text.en
+    : text.es
 }
 
 function formatDate(date: string) {
   const [yearStr, monthStr, dayStr] = date.split('-')
   const year = Number(yearStr)
-  const month = monthStr ? Number(monthStr) : undefined
-  const day = dayStr ? Number(dayStr) : undefined
+  const month = monthStr
+    ? Number(monthStr)
+    : undefined
+  const day = dayStr
+    ? Number(dayStr)
+    : undefined
 
   if (!year || Number.isNaN(year)) {
     return null
@@ -40,13 +48,19 @@ function formatDate(date: string) {
     return String(year)
   }
 
-  const format = day === undefined ? 'MMM YYYY' : 'D MMM YYYY'
+  const format = day === undefined
+    ? 'MMM YYYY'
+    : 'D MMM YYYY'
   return useDateFormat(new Date(year, month - 1, day ?? 1), format, { locales: locale.value ?? 'en' }).value
 }
 
 function formatDateRange(entry: { startDate?: string, endDate?: string }) {
-  const start = entry.startDate ? formatDate(entry.startDate) : null
-  const end = entry.endDate ? formatDate(entry.endDate) : null
+  const start = entry.startDate
+    ? formatDate(entry.startDate)
+    : null
+  const end = entry.endDate
+    ? formatDate(entry.endDate)
+    : null
 
   if (start && end) {
     return `${start} – ${end}`

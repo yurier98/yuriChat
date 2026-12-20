@@ -40,7 +40,11 @@ defineShortcuts({
   enter: () => openMessageModal.value = !openMessageModal.value,
   meta_k: () => openMessageModal.value = !openMessageModal.value,
   meta_d: () => openClearModal.value = !openClearModal.value,
-  l: () => changeLocale(locale.value === 'en' ? 'es' : locale.value === 'es' ? 'es' : 'en'),
+  l: () => changeLocale(locale.value === 'en'
+    ? 'es'
+    : locale.value === 'es'
+      ? 'es'
+      : 'en'),
   t: () => toggleDark({ clientX: window.innerWidth / 2, clientY: window.innerHeight }),
 })
 

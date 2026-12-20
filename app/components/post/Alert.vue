@@ -5,7 +5,9 @@ const props = defineProps<{
 
 const { t, locale } = useI18n({ useScope: 'global' })
 
-const isForeign = computed(() => props.contentLocale !== (locale.value === 'es' ? 'es' : 'en'))
+const isForeign = computed(() => props.contentLocale !== (locale.value === 'es'
+  ? 'es'
+  : 'en'))
 </script>
 
 <template>

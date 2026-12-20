@@ -26,7 +26,17 @@ export default defineNuxtConfig({
   css: ['~/assets/css/main.css'],
 
   // Nuxt Modules
-  modules: ['@nuxt/ui', '@nuxtjs/seo', '@nuxt/content', 'nuxt-studio', '@vueuse/nuxt', '@nuxtjs/google-fonts', '@nuxt/image', '@vueuse/motion/nuxt', '@pinia/nuxt', '@nuxtjs/i18n'],
+  modules: [
+    '@nuxt/ui',
+    '@nuxtjs/seo',
+    '@nuxt/content',
+    'nuxt-studio',
+    '@vueuse/nuxt',
+    '@nuxt/image',
+    '@vueuse/motion/nuxt',
+    '@pinia/nuxt',
+    '@nuxtjs/i18n',
+  ],
 
   icon: {
     serverBundle: 'local',
@@ -82,7 +92,22 @@ export default defineNuxtConfig({
     build: {
       markdown: {
         highlight: {
-          langs: ['json', 'js', 'ts', 'html', 'css', 'vue', 'shell', 'mdc', 'md', 'yaml', 'python', 'ts', 'javascript', 'r'],
+          langs: [
+            'json',
+            'js',
+            'ts',
+            'html',
+            'css',
+            'vue',
+            'shell',
+            'mdc',
+            'md',
+            'yaml',
+            'python',
+            'ts',
+            'javascript',
+            'r',
+          ],
           theme: 'github-dark',
         },
         remarkPlugins: {
@@ -145,15 +170,15 @@ export default defineNuxtConfig({
     restructureDir: '',
   },
 
-  // Nuxt Google Fonts
-  googleFonts: {
-    display: 'swap',
-    families: {
-      'Inter': [400, 500, 600, 700, 800, 900],
-      'Sofia Sans': [400],
-      'DM Sans': [400, 500, 600, 700, 800, 900],
-      'Dancing Script': [400, 700],
-    },
+  // Nuxt Fonts (bundled with @nuxt/ui)
+  fonts: {
+    families: [
+      {
+        name: 'DM Sans',
+        weights: [400, 500, 600, 700, 800, 900],
+        global: true,
+      },
+    ],
   },
 
   // Nitro
@@ -174,7 +199,12 @@ export default defineNuxtConfig({
 
   studio: {
     // repository auto-detected from VERCEL_GIT_* env vars when deployed via Git
-    repository: { provider: 'github', owner: 'yurier98', repo: 'yuriChat', branch: 'main' },
+    repository: {
+      provider: 'github',
+      owner: 'yurier98',
+      repo: 'yuriChat',
+      branch: 'main',
+    },
   },
 
   // Nuxt Env

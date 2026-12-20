@@ -28,8 +28,12 @@ const googleMapsUrl = computed(() => {
 })
 
 // Hemisferios según el signo de las coordenadas
-const latitudeHemisphere = computed(() => props.location.coordinates.latitude >= 0 ? 'N' : 'S')
-const longitudeHemisphere = computed(() => props.location.coordinates.longitude >= 0 ? 'E' : 'O')
+const latitudeHemisphere = computed(() => props.location.coordinates.latitude >= 0
+  ? 'N'
+  : 'S')
+const longitudeHemisphere = computed(() => props.location.coordinates.longitude >= 0
+  ? 'E'
+  : 'O')
 </script>
 
 <template>
