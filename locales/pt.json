@@ -170,7 +170,7 @@
       }
     },
     "projects": {
-      "main": "Produtos que arquitetei e construí: uma plataforma nacional de gestão de ciência e inovação, uma plataforma colaborativa de conhecimento validada com mais de 60 estudantes simultâneos, uma extensão do VS Code com mais de 4.400 downloads e experimentos com IA.{space} Estes são os que mais me orgulham; veja todos na página de {projects}.",
+      "main": "Produtos que arquitetei e construí: uma plataforma nacional de gestão de ciência e inovação, uma plataforma colaborativa de conhecimento validada com mais de 60 estudantes simultâneos, uma extensão do VS Code com mais de 4.200 downloads e experimentos com IA.{space} Estes são os que mais me orgulham; veja todos na página de {projects}.",
       "link": "Projetos"
     },
     "writings": {

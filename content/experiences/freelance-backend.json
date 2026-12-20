@@ -6,7 +6,7 @@
   },
   "company": "Freelancer",
   "startDate": "2025-03",
-  "endDate": "2025-05",
+  "endDate": "2025-11",
   "location": {
     "en": "Havana, Cuba",
     "es": "La Habana, Cuba",
@@ -14,9 +14,9 @@
   },
   "highlights": [
     {
-      "en": "I designed and implemented the backend architecture of a remittance system with Django and Django REST Framework, prioritizing scalability, high performance and security to guarantee reliable and efficient financial operations.",
-      "es": "Diseñé e implementé la arquitectura backend de un sistema de remesas con Django y Django REST Framework, priorizando la escalabilidad, el alto rendimiento y la seguridad para garantizar operaciones financieras confiables y eficientes.",
-      "pt": "Projetei e implementei a arquitetura backend de um sistema de remessas com Django e Django REST Framework, priorizando escalabilidade, desempenho e segurança para operações financeiras confiáveis."
+      "en": "I designed and implemented the backend architecture of a remittance system with Django and Django REST Framework and Django GraphQL, prioritizing scalability, high performance and security to guarantee reliable and efficient financial operations.",
+      "es": "Diseñé e implementé la arquitectura backend de un sistema de remesas con Django y Django REST Framework y Django GraphQL, priorizando la escalabilidad, el alto rendimiento y la seguridad para garantizar operaciones financieras confiables y eficientes.",
+      "pt": "Projetei e implementei a arquitetura backend de um sistema de remessas com Django e Django REST Framework e Django GraphQL, priorizando escalabilidade, desempenho e segurança para operações financeiras confiáveis."
     },
     {
       "en": "I developed and managed a secure and efficient RESTful API for processing financial transactions, implementing JWT authentication and robust transaction handling to guarantee integrity and availability in critical operations.",
@@ -37,6 +37,7 @@
   "tags": [
     "Django",
     "Django REST Framework",
+    "GraphQL",
     "JWT",
     "REST API"
   ]

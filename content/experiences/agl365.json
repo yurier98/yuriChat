@@ -6,7 +6,7 @@
   },
   "company": "AGL 365",
   "startDate": "2026-01",
-  "endDate": "2026-03",
+  "endDate": "2026-04",
   "location": {
     "en": "Remote, Las Vegas, USA",
     "es": "Remoto, Las Vegas, EE. UU.",
@@ -34,6 +34,11 @@
       "pt": "Garanti a entrega contínua do projeto na infraestrutura da AWS."
     },
     {
+      "en": "Integrated payments and subscriptions with Stripe.",
+      "es": "Integré pagos y suscripciones con Stripe.",
+      "pt": "Integrei pagamentos e assinaturas com Stripe."
+    },
+    {
       "en": "Process Automation: I implemented automation tools for the sales funnel and data management within the website, improving operational efficiency and prospect tracking.",
       "es": "Automatización de Procesos: implementé herramientas de automatización para el embudo de ventas y la gestión de datos dentro del sitio web, mejorando la eficiencia operativa y el seguimiento de prospectos.",
       "pt": "Automação de processos: implementei ferramentas para automatizar o funil de vendas e a gestão de dados no site, melhorando a eficiência operacional e o acompanhamento de prospects."
@@ -49,6 +54,7 @@
     "Vue.js",
     "Nuxt",
     "AWS",
+    "Stripe",
     "Swift",
     "Apple Intelligence"
   ]

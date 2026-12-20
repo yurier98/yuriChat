@@ -29,7 +29,7 @@ Lancei a extensão em 31 de dezembro, na véspera de Ano-Novo, como uma primeira
 
 O projeto está publicado no [Open VSX](https://open-vsx.org/extension/YurierHerrera/todo4vcode), no [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=YurierHerrera.todo4vcode) e seu código está disponível no [GitHub](https://github.com/yurier98/ToDo4VCode).
 
-São mais de 4.400 downloads no total: mais de 3.800 no Open VSX e mais de 600 no Visual Studio Marketplace (mais de 400 instalações). A versão atual é a 1.4.2. O peso do Open VSX é um sinal importante, porque esse registro é o canal natural de muitos editores compatíveis com VS Code que não dependem diretamente do marketplace da Microsoft. A extensão também mantém uma avaliação pública de 5,0 estrelas, com comentários que destacam sua utilidade e simplicidade.
+São mais de 4.200 downloads no total: mais de 3.800 no Open VSX e mais de 400 instalações no Visual Studio Marketplace. A versão atual é a 1.4.2. O peso do Open VSX é um sinal importante, porque esse registro é o canal natural de muitos editores compatíveis com VS Code que não dependem diretamente do marketplace da Microsoft. A extensão também mantém uma avaliação pública de 5,0 estrelas, com comentários que destacam sua utilidade e simplicidade.
 
 Esse crescimento confirma a hipótese inicial: os desenvolvedores não precisam de mais um quadro isolado, precisam de uma forma mais direta de transformar o trabalho pendente em ações visíveis dentro do editor.
 

@@ -1,0 +1,17 @@
+{
+  "kind": "degree",
+  "title": {
+    "en": "Postgraduate degree in Project Management",
+    "es": "Posgrado en Gestión de Proyectos",
+    "pt": "Pós-graduação em Gestão de Projetos"
+  },
+  "institution": "Universidad de las Ciencias Informáticas",
+  "institutionUrl": "https://www.uci.cu",
+  "location": {
+    "en": "Havana, Cuba",
+    "es": "La Habana, Cuba",
+    "pt": "Havana, Cuba"
+  },
+  "startDate": "2024-04",
+  "endDate": "2025-04"
+}

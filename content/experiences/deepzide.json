@@ -1,0 +1,48 @@
+{
+  "title": {
+    "en": "Fullstack Developer & Business Analyst",
+    "es": "Desarrollador Fullstack y Analista de Negocio",
+    "pt": "Desenvolvedor Fullstack & Analista de Negócios"
+  },
+  "company": "DeepZide",
+  "startDate": "2026-05",
+  "location": {
+    "en": "Remote, Uruguay",
+    "es": "Remoto, Uruguay",
+    "pt": "Remoto, Uruguai"
+  },
+  "highlights": [
+    {
+      "en": "Full-stack development of ERP systems for the steel structure industry, integrating production, estimating, procurement and industrialised construction project management.",
+      "es": "Desarrollo full stack de sistemas ERP para la industria de estructuras de acero, integrando producción, presupuestos, compras y gestión de proyectos de construcción industrializada.",
+      "pt": "Desenvolvimento full stack de sistemas ERP para a indústria de estruturas de aço, integrando produção, orçamentação, compras e gestão de projetos de construção industrializada."
+    },
+    {
+      "en": "Contributing to an intelligent production planning system that streamlines industrial processes, cuts planning time and improves operational efficiency.",
+      "es": "Participo en un sistema inteligente de planificación de la producción que optimiza procesos industriales, reduce tiempos de planificación y mejora la eficiencia operativa.",
+      "pt": "Participo de um sistema inteligente de planejamento da produção que otimiza processos industriais, reduz o tempo de planejamento e melhora a eficiência operacional."
+    },
+    {
+      "en": "Business analysis and requirements elicitation: BPMN process mapping and turning operational needs into software.",
+      "es": "Análisis de negocio y levantamiento de requisitos: modelado de procesos con BPMN y traducción de necesidades operativas en soluciones tecnológicas.",
+      "pt": "Análise de negócios e levantamento de requisitos: mapeamento de processos com BPMN e tradução de necessidades operacionais em soluções tecnológicas."
+    },
+    {
+      "en": "Cross-platform iOS and Android apps with Expo, and real-time communication with APIs, NestJS and WebSockets.",
+      "es": "Aplicaciones móviles multiplataforma para iOS y Android con Expo, y comunicación en tiempo real con APIs, NestJS y WebSockets.",
+      "pt": "Aplicativos multiplataforma para iOS e Android com Expo e comunicação em tempo real com APIs, NestJS e WebSockets."
+    },
+    {
+      "en": "Automation of estimating and data capture, reducing manual errors and administrative time.",
+      "es": "Automatización de presupuestos y captura de datos, reduciendo errores manuales y tiempo administrativo.",
+      "pt": "Automação de orçamentos e captura de dados, reduzindo erros manuais e tempo administrativo."
+    }
+  ],
+  "tags": [
+    "ERP",
+    "NestJS",
+    "Expo",
+    "WebSockets",
+    "BPMN"
+  ]
+}

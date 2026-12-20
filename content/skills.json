@@ -19,6 +19,14 @@
         {
           "name": "Python",
           "icon": "i-logos-python"
+        },
+        {
+          "name": "SQL",
+          "icon": "i-ph-database-duotone"
+        },
+        {
+          "name": "Swift",
+          "icon": "i-logos-swift"
         }
       ]
     },
@@ -53,6 +61,14 @@
         {
           "name": "TailwindCSS",
           "icon": "i-logos-tailwindcss-icon"
+        },
+        {
+          "name": "React",
+          "icon": "i-logos-react"
+        },
+        {
+          "name": "Bootstrap",
+          "icon": "i-logos-bootstrap"
         }
       ]
     },
@@ -71,6 +87,10 @@
         {
           "name": "Swift (iOS)",
           "icon": "i-logos-swift"
+        },
+        {
+          "name": "Expo",
+          "icon": "i-simple-icons-expo"
         }
       ]
     },
@@ -105,6 +125,22 @@
         {
           "name": "MariaDB",
           "icon": "i-logos-mariadb-icon"
+        },
+        {
+          "name": "NestJS",
+          "icon": "i-logos-nestjs"
+        },
+        {
+          "name": "Odoo",
+          "icon": "i-simple-icons-odoo"
+        },
+        {
+          "name": "Shopify API",
+          "icon": "i-logos-shopify"
+        },
+        {
+          "name": "MySQL",
+          "icon": "i-logos-mysql-icon"
         }
       ]
     },
@@ -303,6 +339,27 @@
             "es": "Adaptabilidad",
             "pt": "Adaptabilidade"
           }
+        },
+        {
+          "name": {
+            "en": "Mentoring",
+            "es": "Mentoría",
+            "pt": "Mentoria"
+          }
+        },
+        {
+          "name": {
+            "en": "Time management",
+            "es": "Gestión del tiempo",
+            "pt": "Gestão do tempo"
+          }
+        },
+        {
+          "name": {
+            "en": "Proactivity",
+            "es": "Proactividad",
+            "pt": "Proatividade"
+          }
         }
       ]
     },
@@ -361,6 +418,10 @@
             "pt": "Realidade aumentada"
           },
           "icon": "i-ph-cube-focus-duotone"
+        },
+        {
+          "name": "Machine Learning",
+          "icon": "i-ph-cpu-duotone"
         }
       ]
     },
