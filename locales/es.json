@@ -182,8 +182,8 @@
       "main": "Aquí tienes mi currículum. Puedes descargarlo en PDF:",
       "uploaded": "Cargado",
       "files": {
-        "en": "Versión en inglés",
-        "pdf": "Archivo pdf"
+        "pdf": "Archivo pdf",
+        "pt": "Versión en portugués"
       }
     },
     "projects": {

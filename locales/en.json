@@ -191,8 +191,8 @@
       "main": "Here is my résumé. You can download it as a PDF:",
       "uploaded": "Uploaded",
       "files": {
-        "en": "English version",
-        "pdf": "PDF file"
+        "pdf": "PDF file",
+        "pt": "Portuguese version"
       }
     },
     "skills": "These are the technologies and tools I work with, along with the methodologies and skills I apply when leading projects: programming languages, web and mobile development, backend, DevOps, project management and soft skills.",

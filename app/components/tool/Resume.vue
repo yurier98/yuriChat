@@ -8,8 +8,8 @@ interface ResumeFile {
 
 const resumes = ref<ResumeFile[]>([
   {
-    name: t('tool.resume.files.en'),
-    file: '/resumes/CV M1 2026 EN.pdf',
+    name: t('tool.resume.files.pt'),
+    file: '/resumes/CV_Yurier_Herrera.pdf',
   },
 ])
 </script>

@@ -191,8 +191,8 @@
       "main": "Aqui está meu currículo. Baixe em PDF:",
       "uploaded": "Enviado",
       "files": {
-        "en": "Versão em inglês",
-        "pdf": "Arquivo PDF"
+        "pdf": "Arquivo PDF",
+        "pt": "Versão em português"
       }
     },
     "skills": "Tecnologias, ferramentas, metodologias e competências que aplico ao arquitetar produtos e liderar projetos.",
